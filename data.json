@@ -1,13 +1,13 @@
 {
  "title": "MMM Marketing Hub",
  "summary": "Saturday weekly review is on this page under Weekly reviews (7 to 14 Nov). Reach about 1,108 across 53 posts, down about 68%. Whop: 281 store visits, 3 new trials, 1 trial converted at $0 on a promo, $149.99 from 2 renewals, MRR $2,007.54 with 19 paid. The 15 to 21 Nov batch was reworked around what worked and is awaiting approval. Nothing is scheduled or sent.",
- "updated": "Sat 21 Nov 2026, 07:34 London",
- "data_as_of": "2026-11-21 ~07:30 London",
+ "updated": "Sun 22 Nov 2026, 07:35 London",
+ "data_as_of": "2026-11-22 ~07:30 London",
  "cards": [
   {
    "label": "Reach",
-   "value": "5281",
-   "sub": "views: YouTube 2596, X 2226, Facebook 459"
+   "value": "5356",
+   "sub": "views: YouTube 2600, X 2297, Facebook 459"
   },
   {
    "label": "Best post",
@@ -1305,7 +1305,7 @@
    "facebook": "https://www.facebook.com/reel/1140960511914738/",
    "x": null,
    "video": null,
-   "yt_views": 12,
+   "yt_views": 13,
    "fb_impr": 0,
    "x_impr": 0,
    "likes": 2,
@@ -1350,7 +1350,7 @@
    "facebook": null,
    "x": null,
    "video": null,
-   "yt_views": 14,
+   "yt_views": 15,
    "fb_impr": 0,
    "x_impr": 0,
    "likes": 1,
@@ -1382,7 +1382,7 @@
    "video": null,
    "yt_views": 0,
    "fb_impr": 0,
-   "x_impr": 29,
+   "x_impr": 33,
    "likes": 1,
    "comments": 1
   },
@@ -1410,7 +1410,7 @@
    "facebook": null,
    "x": "https://x.com/188479184/status/2123529488130511121",
    "video": null,
-   "yt_views": 6,
+   "yt_views": 8,
    "fb_impr": 0,
    "x_impr": 36,
    "likes": 2,
@@ -1427,7 +1427,7 @@
    "video": null,
    "yt_views": 0,
    "fb_impr": 0,
-   "x_impr": 26,
+   "x_impr": 31,
    "likes": 0,
    "comments": 0
   },
@@ -1442,38 +1442,65 @@
    "video": null,
    "yt_views": 0,
    "fb_impr": 0,
+   "x_impr": 32,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "P73_above_high_weak_close_question",
+   "short": "P73_above_high_weak_close_question",
+   "when": "Sat 21 Nov 09:01",
+   "status": "Published",
+   "youtube": null,
+   "facebook": "https://www.facebook.com/122230347332509369/posts/122233092116509369",
+   "x": "https://x.com/188479184/status/2124065677623366132",
+   "video": null,
+   "yt_views": 0,
+   "fb_impr": 0,
+   "x_impr": 30,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "P74_took_the_low_answer",
+   "short": "P74_took_the_low_answer",
+   "when": "Sat 21 Nov 18:03",
+   "status": "Published",
+   "youtube": null,
+   "facebook": null,
+   "x": "https://x.com/188479184/status/2124201995863032252",
+   "video": null,
+   "yt_views": 0,
+   "fb_impr": 0,
    "x_impr": 0,
    "likes": 0,
    "comments": 0
   },
   {
-   "title": "X: Above yesterday's high, but a weak close (chart question)",
-   "when": "Sat 21 Nov 09:00",
-   "status": "Scheduled",
-   "video": null,
+   "title": "P75_weak_close_outside_day_question_fb",
+   "short": "P75_weak_close_outside_day_question_fb",
+   "when": "Sat 21 Nov 11:27",
+   "status": "Published",
    "youtube": null,
-   "facebook": null,
-   "x": null
-  },
-  {
-   "title": "X: Answer: 6 Oct did not take the high",
-   "when": "Sat 21 Nov 18:00",
-   "status": "Scheduled",
+   "facebook": "https://www.facebook.com/122230347332509369/posts/122233092476509369",
+   "x": null,
    "video": null,
-   "youtube": null,
-   "facebook": null,
-   "x": null
+   "yt_views": 0,
+   "fb_impr": 0,
+   "x_impr": 0,
+   "likes": 0,
+   "comments": 0
   }
  ],
  "channels": [
   {
    "name": "YouTube",
-   "value": 2596,
+   "value": 2600,
    "meta": "views"
   },
   {
    "name": "X",
-   "value": 2226,
+   "value": 2297,
    "meta": "impressions"
   },
   {
@@ -1631,6 +1658,14 @@
   {
    "date": "2026-11-20",
    "v": 49
+  },
+  {
+   "date": "2026-11-21",
+   "v": 20
+  },
+  {
+   "date": "2026-11-22",
+   "v": 34
   }
  ],
  "pipeline": [
@@ -1726,7 +1761,7 @@
  ],
  "revenue": {
   "this_week": {
-   "label": "15 to 21 Nov (so far)",
+   "label": "15 to 21 Nov",
    "usd": 0.0,
    "renewals": 0
   },
@@ -1773,7 +1808,7 @@
  "scoreboard": {
   "title": "Targets vs results",
   "window": "1 to 30 Nov 2026",
-  "day": 21,
+  "day": 22,
   "days": 30,
   "note": "These are targets we are aiming for, not forecasts. Actuals come from Whop (read-only) and are counts only. Wise payers on 100% codes count as paid.",
   "baselines": [
@@ -1798,16 +1833,16 @@
    {
     "label": "Whop page visits",
     "target": "1,000+",
-    "prorated": 700.0,
-    "actual": 543,
+    "prorated": 733.3,
+    "actual": 563,
     "unit": "",
-    "pct": 54,
+    "pct": 56,
     "status": "Behind"
    },
    {
     "label": "Free Master Class sign-ups",
     "target": "30 (target)",
-    "prorated": 21.0,
+    "prorated": 22.0,
     "actual": 0,
     "unit": "",
     "pct": 0,
@@ -1816,7 +1851,7 @@
    {
     "label": "Pro trials started",
     "target": "5 to 10",
-    "prorated": 3.5,
+    "prorated": 3.7,
     "actual": 9,
     "unit": "",
     "pct": 100,
@@ -1834,16 +1869,16 @@
    {
     "label": "New paying members",
     "target": "2 to 3",
-    "prorated": 1.4,
-    "actual": 1,
+    "prorated": 1.5,
+    "actual": 2,
     "unit": "",
-    "pct": 50,
-    "status": "Behind"
+    "pct": 100,
+    "status": "Ahead"
    },
    {
     "label": "Added recurring revenue",
     "target": "+$160 to $240 a month",
-    "prorated": 112.0,
+    "prorated": 117.3,
     "actual": -4.25,
     "unit": "$",
     "pct": 0,
@@ -1993,6 +2028,100 @@
  },
  "footer": "Education only. Not financial advice. Hypothetical results based on past data. Past results don't guarantee future results.",
  "daily_reports": [
+  {
+   "date": "2026-11-21",
+   "label": "Sat 21 Nov 2026 (London)",
+   "source": "Buffer read 22 Nov ~07:30 London (X metrics 21 Nov 16:04 UTC for the morning post, YouTube 22 Nov 02:56 UTC). 7-day average = per post, posts published 14 to 20 Nov, stale zero readings left out. Whop read 22 Nov ~07:30 London.",
+   "verdict": "Below expectation",
+   "tone": "bad",
+   "verdict_why": "Four posts went out on 21 Nov: 2 on X and 2 on Facebook (Facebook is connected again after 4 silent days) and no YouTube Short. Only the 09:01 X post has a real reading: 30 impressions, 0 likes, 0 comments, vs a 7-day X average of 39.2 impressions. The 18:03 X post and both Facebook posts were measured seconds after publishing, so their 0 is stale, not real. Whop had 20 store visits (down from 49 on 20 Nov), 0 new trials, 0 new paid and $0 collected. Month to date (day 22 of 30): 563 Whop visits vs about 733 by now (behind), 9 Pro trials vs about 3.7 to 7.3 (ahead), 2 new paid (incl. 1 new 100% promo member at 00:16 on 22 Nov) vs about 1.5 to 2.2 (on track), Free Master Class sign-ups 0 vs 22 (behind), added recurring revenue -$4.25 vs about +$117 to $176 (behind).",
+   "channels": [
+    {
+     "name": "X",
+     "metric": "impressions",
+     "avg": {
+      "views": 39.2,
+      "likes": 0.1,
+      "comments": 0.1,
+      "clicks": 0.0
+     },
+     "avg_note": "median 36 impressions per post, 12 posts published 14 to 20 Nov",
+     "posts": [
+      [
+       "09:01",
+       "Above yesterday's high but a weak close: does the next day take the high? (chart question, 6 Oct)",
+       30,
+       0,
+       0,
+       0
+      ],
+      [
+       "18:03",
+       "Answer: no, 6 Oct took the low (56.8% stat)",
+       null,
+       null,
+       null,
+       null
+      ]
+     ]
+    },
+    {
+     "name": "YouTube",
+     "metric": "views",
+     "avg": {
+      "views": 16.5,
+      "likes": 1.1,
+      "comments": 0.0,
+      "clicks": null
+     },
+     "avg_note": "median 14.5 views per post, 8 posts published 14 to 20 Nov",
+     "posts": []
+    },
+    {
+     "name": "Facebook",
+     "metric": "impressions",
+     "avg": {
+      "views": 4.3,
+      "likes": 0.2,
+      "comments": 0.0,
+      "clicks": 0.0
+     },
+     "avg_note": "median 6 impressions per post, 6 posts published 14 to 20 Nov",
+     "posts": [
+      [
+       "11:26",
+       "Above yesterday's high but a weak close (same chart question as X, 6 Oct)",
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       "11:27",
+       "Outside day closing in its bottom half: does the next day take the low? (8 Sep)",
+       null,
+       null,
+       null,
+       null
+      ]
+     ]
+    }
+   ],
+   "best": "X chart question at 09:01 (30 impressions, 0 likes, 0 comments): the only post with a real reading, at about the 7-day X average, with no engagement. Best by default.",
+   "worst": "No post can be called worst on real data: the X 18:03 answer and both Facebook posts show 0 only because Buffer measured them seconds after publishing. The real miss is again no YouTube Short (none published 20 or 21 Nov) and that both Facebook posts went out about 2.5 hours after the 09:00 slot.",
+   "followers": "X followers 552 and YouTube subscribers 625 (no change since 18 Nov). No Facebook follower count available.",
+   "whop": "20 store visits on 21 Nov (49 on 20 Nov, 563 since 1 Nov); 34 more visits by about 07:30 London on 22 Nov. 0 new trials and 0 free Mastery claims on 21 Nov; 0 new paid and $0 collected. Overnight on 22 Nov: 1 new 100 percent promo member (counted as paid) and a failed first charge of $45 on the MMM monthly trial. Revenue this week (15 to 21 Nov) $0 vs last week (8 to 14 Nov) $149.99.",
+   "learned": [
+    "Reach per post is flat (X median about 30 impressions, YouTube about 12 views) and followers did not move (X 552, YouTube 625).",
+    "Visits fell back to 20 on 21 Nov but 34 arrived by early morning on 22 Nov, so something is sending traffic again; all of it is untagged, so the source is unknown.",
+    "The Buffer queue is empty: nothing is scheduled for 22 Nov or later."
+   ],
+   "suggestions": [
+    "Refill the Buffer queue today: nothing is scheduled for X, Facebook or YouTube, so tonight and tomorrow will be silent.",
+    "Put a tagged link (utm_source=youtube, facebook or x) in every caption so the 34-visit morning and the next trial can be traced to a channel.",
+    "Restart a daily YouTube Short (none went out 20 or 21 Nov) and keep the chart-first Yes/No question on X and Facebook, posting Facebook at the same 09:00 slot as X."
+   ]
+  },
   {
    "date": "2026-11-20",
    "label": "Fri 20 Nov 2026 (London)",
@@ -2502,133 +2631,6 @@
     "Four first charges are past due and three retry on 17 Nov at about 01:46, 02:09 and 03:27 London: consider short card-update notes before then (needs Max's OK and a send path). The new 15 Nov failure has no retry date read yet.",
     "Nothing is scheduled in Buffer after 15 Nov 21:30. Queue Monday onward, keep the plain question title style, and use the 13:30 X slot, because the single X post on 15 Nov reached only 13 impressions.",
     "Store visits rose to 23 on 15 Nov, but 202 of 209 visitors since 1 Nov are untagged: add a tagged link (utm_source) on each YouTube and Facebook post caption so the next trial can be traced to a channel."
-   ]
-  },
-  {
-   "date": "2026-11-14",
-   "label": "Sat 14 Nov 2026 (London)",
-   "source": "Buffer read 15 Nov ~07:30 London (X and Facebook metrics updated 14 Nov 23:03 to 23:08, YouTube 15 Nov 03:36; the 18:00 posts were only 5 hours old then, so their numbers are early). 7-day average = per post, posts published 7 to 13 Nov. Whop read 15 Nov ~07:30 London.",
-   "verdict": "Below expectation",
-   "tone": "bad",
-   "verdict_why": "Reach stayed small, store traffic fell to 3 visits and both Pro trials that ended on 14 Nov failed to pay. Month to date (day 15 of 30): 409 Whop visits vs about 500 by today (on pace, 82%), 8 Pro trials vs about 2.5 (ahead), 1 new paid vs about 1 (on track), Free Master Class sign-ups 0 vs about 15 (behind), added monthly recurring revenue -$4.25 vs about +$80 (behind). On 14 Nov X posts got 27 to 36 impressions each, YouTube 8 and 12 views and Facebook 1 to 5 impressions. Whop visits were 3 (10 on 13 Nov), one new Pro trial late at night (23:51), no free sign-up. Two Pro first charges failed ($799.99 yearly and $79.99 monthly), so nothing was collected.",
-   "channels": [
-    {
-     "name": "X",
-     "metric": "impressions",
-     "avg": {
-      "views": 41.5,
-      "likes": 0.1,
-      "comments": 0.1,
-      "clicks": 0.0
-     },
-     "avg_note": "median 40 impressions per post, 16 posts published 7 to 13 Nov",
-     "posts": [
-      [
-       "13:30",
-       "Daily Bias: day closes above yesterday's high (video)",
-       27,
-       0,
-       0,
-       0
-      ],
-      [
-       "15:00",
-       "A map is not a signal (video)",
-       36,
-       0,
-       0,
-       0
-      ],
-      [
-       "18:00",
-       "Spot the Candle #6 answer (image)",
-       28,
-       0,
-       0,
-       0
-      ]
-     ]
-    },
-    {
-     "name": "YouTube",
-     "metric": "views",
-     "avg": {
-      "views": 20.1,
-      "likes": 1.2,
-      "comments": 0.2,
-      "clicks": null
-     },
-     "avg_note": "median 19 views per post, 13 posts published 7 to 13 Nov",
-     "posts": [
-      [
-       "13:30",
-       "Daily Bias: day closes above yesterday's high",
-       8,
-       0,
-       0,
-       null
-      ],
-      [
-       "15:00",
-       "A map is not a signal",
-       12,
-       0,
-       0,
-       null
-      ]
-     ]
-    },
-    {
-     "name": "Facebook",
-     "metric": "impressions",
-     "avg": {
-      "views": 5.8,
-      "likes": 0.3,
-      "comments": 0.0,
-      "clicks": 0.0
-     },
-     "avg_note": "median 4 impressions per post, 24 posts published 7 to 13 Nov",
-     "posts": [
-      [
-       "13:30",
-       "Daily Bias: day closes above yesterday's high (video)",
-       5,
-       1,
-       0,
-       0
-      ],
-      [
-       "15:00",
-       "A map is not a signal (video)",
-       4,
-       0,
-       0,
-       0
-      ],
-      [
-       "18:00",
-       "Spot the Candle #6 answer (image)",
-       1,
-       0,
-       0,
-       0
-      ]
-     ]
-    }
-   ],
-   "best": "X 15:00 \"A map is not a signal\": 36 impressions, the top X post of the day, and YouTube 15:00 same video got 12 views, the most on YouTube. Facebook 13:30 Daily Bias got 5 impressions and the only like of the day.",
-   "worst": "Facebook 18:00 Spot the Candle #6 answer: 1 impression (5 hours old at the read, so early). The 13:30 bullish Daily Bias video got 27 impressions on X, 8 views on YouTube and 5 on Facebook, fewer than the bearish one the day before (33, 28 and 5). Nobody commented on any post.",
-   "followers": "X followers 554 (555 on 14 Nov, -1). YouTube subscribers 622 (619 on 14 Nov, +3). No Facebook follower count available through Buffer.",
-   "whop": "3 store visits on 14 Nov (10 on 13 Nov, 409 since 1 Nov). 1 new Pro trial (23:51 London, 90-day plan, 100% promo), 0 free sign-ups on 14 Nov (one free claim came at 00:58 on 15 Nov), 0 new paid, 0 payments collected. 2 failed payments: Pro yearly $799.99 (15:25, insufficient funds, retry 17 Nov about 03:27 London) and Pro monthly $79.99 (19:36, bank restriction, retry 17 Nov about 02:09), both first charges after the 7 Nov trials. Perfect Entry $70 from 13 Nov is still past due (retry 17 Nov about 01:46). Whop MRR 2,223.28 on the 15 Nov reading, but about $145 of it is the past-due memberships. Paid active members 19. Upcoming: one Pro trial ends today at 14:18 (already set to cancel) and one at 21:31 London ($79.99 monthly).",
-   "learned": [
-    "The bullish Daily Bias video drew slightly fewer views than the bearish one, so the second day of the series did not build on the first.",
-    "The \"A map is not a signal\" video, a plain myth title, again beat the Daily Bias titles on X and YouTube, consistent with plain contrast titles beating series titles.",
-    "Two of three Pro trials that reached their first charge failed to pay (insufficient funds, card restriction), so card failures, not cancellations, are the main trial leak right now."
-   ],
-   "suggestions": [
-    "Trial ends today at 21:31 London ($79.99 monthly): draft a short check-in note (needs Max's OK and a send path).",
-    "Three first charges are past due and retry on 17 Nov at about 01:46, 02:09 and 03:27 London: consider short card-update notes before then (needs Max's OK). One failure was a bank restriction on online payments, so a different card may be needed.",
-    "Two posts are queued for today (13:30 and 21:30). Nothing is queued after that, so schedule Monday onward today and put the reply-able question in the first line of each caption."
    ]
   }
  ],
@@ -4229,6 +4231,14 @@
   {
    "date": "2026-11-20",
    "v": 49
+  },
+  {
+   "date": "2026-11-21",
+   "v": 20
+  },
+  {
+   "date": "2026-11-22",
+   "v": 34
   }
  ],
  "tradingview": {
@@ -4867,9 +4877,9 @@
    "launch_days": 25,
    "launch_days_up": 14,
    "launch_median_change_pct": 16,
-   "baseline_days": 106,
-   "baseline_median_change_pct": -1,
-   "baseline_share_up_pct": 48
+   "baseline_days": 108,
+   "baseline_median_change_pct": 1,
+   "baseline_share_up_pct": 50
   },
   "sources": [
    {
@@ -4913,12 +4923,12 @@
    {
     "key": "site",
     "label": "Site visitors (maxmaserati.com)",
-    "total": 262,
-    "range": "25 Aug to 21 Nov 2026",
+    "total": 271,
+    "range": "25 Aug to 22 Nov 2026",
     "countries": [
      {
       "name": "United States",
-      "people": 96
+      "people": 99
      },
      {
       "name": "Haiti",
@@ -4957,6 +4967,10 @@
       "people": 4
      },
      {
+      "name": "Ireland",
+      "people": 4
+     },
+     {
       "name": "Germany",
       "people": 3
      },
@@ -4965,11 +4979,11 @@
       "people": 3
      },
      {
-      "name": "Ireland",
+      "name": "Mexico",
       "people": 3
      },
      {
-      "name": "Mexico",
+      "name": "Sweden",
       "people": 3
      },
      {
@@ -4993,7 +5007,11 @@
       "people": 2
      },
      {
-      "name": "Sweden",
+      "name": "French Guiana",
+      "people": 2
+     },
+     {
+      "name": "Taiwan",
       "people": 2
      },
      {
@@ -5026,10 +5044,6 @@
      },
      {
       "name": "Colombia",
-      "people": 1
-     },
-     {
-      "name": "French Guiana",
       "people": 1
      },
      {
@@ -5089,15 +5103,15 @@
       "people": 1
      },
      {
-      "name": "Taiwan",
-      "people": 1
-     },
-     {
       "name": "Ukraine",
       "people": 1
      },
      {
       "name": "US Virgin Islands",
+      "people": 1
+     },
+     {
+      "name": "JO",
       "people": 1
      }
     ],
@@ -5136,7 +5150,7 @@
      },
      {
       "name": "Dallas",
-      "people": 4
+      "people": 5
      },
      {
       "name": "Miami",
@@ -5144,6 +5158,10 @@
      },
      {
       "name": "Santo Domingo",
+      "people": 4
+     },
+     {
+      "name": "Clonee",
       "people": 4
      },
      {
@@ -5181,13 +5199,9 @@
      {
       "name": "Toronto",
       "people": 3
-     },
-     {
-      "name": "Clonee",
-      "people": 3
      }
     ],
-    "note": "Whop pixel page views, IP location, last 90 days (25 Aug to 21 Nov), re-run 21 Nov. 262 people in total. Cities re-queried by country group (Haiti, US, Dominican Republic, UK, Brazil, India, France, Canada, Ireland); cities in other countries and a few late-alphabet US cities are not listed. Some US city traffic (Ashburn, Council Bluffs, Boardman, The Dalles, Prineville, Forest City) looks like data-center traffic. The country list is cut off after the single-person countries, so a few single-person countries are missing."
+    "note": "Whop pixel page views, IP location, last 90 days (25 Aug to 22 Nov), re-run 22 Nov. 271 people in total. Cities re-queried by country group (Haiti, US, Dominican Republic, UK, Brazil, India, France, Canada, Ireland); cities in other countries and a few late-alphabet US cities carry over from earlier runs. Some US city traffic (Ashburn, Council Bluffs, Boardman, The Dalles, Prineville, Forest City) looks like data-center traffic."
    },
    {
     "key": "store",
@@ -5211,7 +5225,7 @@
     "key": "buyers",
     "label": "Buyers (completed payment)",
     "total": 60,
-    "range": "25 Aug to 21 Nov 2026",
+    "range": "25 Aug to 22 Nov 2026",
     "countries": [
      {
       "name": "United States",
@@ -5296,10 +5310,10 @@
       "people": 3
      }
     ],
-    "note": "People with at least one completed Whop payment (payment.completed, includes $0 trial and free sign-ups), IP location, last 90 days, re-run 21 Nov: 60 people. City list is from one query and may be partly cut off, treat as partial."
+    "note": "People with at least one completed Whop payment (payment.completed, includes $0 trial and free sign-ups), IP location, last 90 days, re-run 22 Nov: 60 people. City list may be partly cut off, treat as partial."
    }
   ],
-  "as_of": "21 Nov 2026",
+  "as_of": "22 Nov 2026",
   "note": "People counted once per range. Cities with fewer than 3 people are hidden."
  }
 }
