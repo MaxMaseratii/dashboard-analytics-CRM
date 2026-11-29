@@ -1,13 +1,13 @@
 {
  "title": "MMM Marketing Hub",
  "summary": "Sat 28 Nov update. Posting resumed on 27 Nov (11 posts across X, Facebook, YouTube and TikTok) but the Buffer queue is empty again and nothing is scheduled for 28 Nov. Store visits jumped to 45 on 27 Nov (798 since 1 Nov), with 0 new trials and 0 new paid that day. Whop: 5 new paying members since 22 Nov, $327.97 collected this week vs $0 last week, MRR $2,178.39 (+$166.60 since 31 Oct). One new failed renewal of $399.99 (legacy plan, card number incorrect).",
- "updated": "Sat 28 Nov 2026, 07:34 London",
- "data_as_of": "2026-11-28 ~07:45 London",
+ "updated": "Sun 29 Nov 2026, 07:27 London",
+ "data_as_of": "2026-11-29 ~07:25 London",
  "cards": [
   {
    "label": "Reach",
-   "value": "5728",
-   "sub": "views: YouTube 2635, X 2566, Facebook 527"
+   "value": "5831",
+   "sub": "views: YouTube 2644, X 2649, Facebook 538"
   },
   {
    "label": "Best post",
@@ -32,7 +32,7 @@
   },
   {
    "label": "Followers",
-   "value": "552 / 628",
+   "value": "551 / 628",
    "sub": "X followers / YouTube subscribers"
   }
  ],
@@ -1572,12 +1572,12 @@
    "when": "Fri 27 Nov 09:00",
    "status": "Published",
    "youtube": "https://www.youtube.com/shorts/sDRVRWQ8S3I",
-   "facebook": null,
+   "facebook": "https://www.facebook.com/reel/1163898183057497/",
    "x": "https://x.com/188479184/status/2126239734749962437",
    "video": null,
-   "yt_views": 17,
-   "fb_impr": 5,
-   "x_impr": 34,
+   "yt_views": 23,
+   "fb_impr": 7,
+   "x_impr": 43,
    "likes": 1,
    "comments": 0
   },
@@ -1587,12 +1587,12 @@
    "when": "Fri 27 Nov 13:01",
    "status": "Published",
    "youtube": "https://www.youtube.com/shorts/MWplJ8gvFgk",
-   "facebook": null,
+   "facebook": "https://www.facebook.com/reel/1178072524644751/",
    "x": "https://x.com/188479184/status/2126300472680079442",
    "video": null,
-   "yt_views": 5,
-   "fb_impr": 5,
-   "x_impr": 41,
+   "yt_views": 6,
+   "fb_impr": 8,
+   "x_impr": 49,
    "likes": 0,
    "comments": 0
   },
@@ -1602,12 +1602,57 @@
    "when": "Fri 27 Nov 18:02",
    "status": "Published",
    "youtube": null,
-   "facebook": null,
+   "facebook": "https://www.facebook.com/reel/2089016511801550/",
    "x": "https://x.com/188479184/status/2126376022744408374",
    "video": null,
    "yt_views": 0,
-   "fb_impr": 1,
-   "x_impr": 34,
+   "fb_impr": 5,
+   "x_impr": 51,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "P84_cyber_monday_scratch_card",
+   "short": "P84_cyber_monday_scratch_card",
+   "when": "Sat 28 Nov 14:15",
+   "status": "Published",
+   "youtube": null,
+   "facebook": "https://www.facebook.com/122230347332509369/posts/122233863152509369",
+   "x": "https://x.com/188479184/status/2126681283514306979",
+   "video": null,
+   "yt_views": 0,
+   "fb_impr": 2,
+   "x_impr": 49,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "P85_scratch_discount_short",
+   "short": "P85_scratch_discount_short",
+   "when": "Sat 28 Nov 17:30",
+   "status": "Published",
+   "youtube": "https://www.youtube.com/shorts/MQs9afEHRcs",
+   "facebook": null,
+   "x": null,
+   "video": null,
+   "yt_views": 0,
+   "fb_impr": 0,
+   "x_impr": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "P86_no_more_morning_analysis",
+   "short": "P86_no_more_morning_analysis",
+   "when": "Sat 28 Nov 20:00",
+   "status": "Published",
+   "youtube": "https://www.youtube.com/shorts/G9AEtkNwdww",
+   "facebook": null,
+   "x": null,
+   "video": null,
+   "yt_views": 2,
+   "fb_impr": 0,
+   "x_impr": 0,
    "likes": 0,
    "comments": 0
   }
@@ -1615,17 +1660,17 @@
  "channels": [
   {
    "name": "YouTube",
-   "value": 2635,
+   "value": 2644,
    "meta": "views"
   },
   {
    "name": "X",
-   "value": 2566,
+   "value": 2649,
    "meta": "impressions"
   },
   {
    "name": "Facebook",
-   "value": 527,
+   "value": 538,
    "meta": "impressions"
   }
  ],
@@ -1806,6 +1851,10 @@
   {
    "date": "2026-11-27",
    "v": 45
+  },
+  {
+   "date": "2026-11-28",
+   "v": 18
   }
  ],
  "pipeline": [
@@ -1947,7 +1996,7 @@
  "scoreboard": {
   "title": "Targets vs results",
   "window": "1 to 30 Nov 2026",
-  "day": 28,
+  "day": 29,
   "days": 30,
   "note": "These are targets we are aiming for, not forecasts. Actuals come from Whop (read-only) and are counts only. Wise payers on 100% codes count as paid.",
   "baselines": [
@@ -1972,16 +2021,16 @@
    {
     "label": "Whop page visits",
     "target": "1,000+",
-    "prorated": 933.3,
-    "actual": 798,
+    "prorated": 966.7,
+    "actual": 816,
     "unit": "",
-    "pct": 80,
+    "pct": 82,
     "status": "On track"
    },
    {
     "label": "Free Master Class sign-ups",
     "target": "30 (target)",
-    "prorated": 28.0,
+    "prorated": 29.0,
     "actual": 0,
     "unit": "",
     "pct": 0,
@@ -1990,7 +2039,7 @@
    {
     "label": "Pro trials started",
     "target": "5 to 10",
-    "prorated": 4.7,
+    "prorated": 4.8,
     "actual": 10,
     "unit": "",
     "pct": 100,
@@ -2017,11 +2066,11 @@
    {
     "label": "Added recurring revenue",
     "target": "+$160 to $240 a month",
-    "prorated": 149.3,
-    "actual": 166.6,
+    "prorated": 154.7,
+    "actual": 86.61,
     "unit": "$",
-    "pct": 100,
-    "status": "On track"
+    "pct": 54,
+    "status": "Behind"
    }
   ],
   "channels": [
@@ -2173,6 +2222,127 @@
  },
  "footer": "Education only. Not financial advice. Hypothetical results based on past data. Past results don't guarantee future results.",
  "daily_reports": [
+  {
+   "date": "2026-11-28",
+   "label": "Sat 28 Nov 2026 (London)",
+   "source": "Buffer metrics read 29 Nov ~07:30 London (Buffer refreshes about daily; X numbers from the X API are fresher; YouTube views from the public Shorts page). 7-day average = per post, posts published 21 to 27 Nov. Whop read 29 Nov.",
+   "verdict": "Below expectation: fewer posts, little reach, one free claim",
+   "tone": "warn",
+   "verdict_why": "Only 5 posts went out on 28 Nov (1 X, 1 Facebook, 1 TikTok, 2 YouTube) against about 11 the day before, and none before 14:15, so reach was thin: the X post got 49 impressions (7-day average per post about 42), Facebook 2 (about 5), the Cyber Monday TikTok 54 views (about 143), YouTube 0 and 2 views at the time of reading (the two Shorts were only 11 and 14 hours old; about 14.5 per Short). Store visits were 18 (45 on 27 Nov), with 0 new trials and 0 new paid members; one free Mastery claim at 18:32 UTC. Targets pace (day 29 of 30): visits 816 vs about 966 (a little behind), trials 10 vs about 4.8 (ahead), trial to paid 42.9% vs about 33% (ahead), new paying members 7 vs about 1.9 (ahead), added recurring revenue +$86.61 vs about +$155 (behind, a past-due $79.99 membership was canceled), Free Master Class sign-ups 0 vs about 29 (behind).",
+   "channels": [
+    {
+     "name": "X",
+     "metric": "impressions",
+     "avg": {
+      "views": 42.2,
+      "likes": 0.2,
+      "comments": 0.0,
+      "clicks": 0.0
+     },
+     "avg_note": "7-day window 21 to 27 Nov: 5 posts; median 43 impressions",
+     "posts": [
+      {
+       "title": "Cyber Monday scratch card",
+       "time": "14:15",
+       "views": 49,
+       "likes": 0,
+       "comments": 0,
+       "clicks": 0,
+       "url": "https://x.com/188479184/status/2126681283514306979"
+      }
+     ]
+    },
+    {
+     "name": "YouTube",
+     "metric": "views",
+     "avg": {
+      "views": 14.5,
+      "likes": 0.0,
+      "comments": 0.0,
+      "clicks": null
+     },
+     "avg_note": "7-day window 21 to 27 Nov: 2 posts; median 14.5 views",
+     "posts": [
+      {
+       "title": "Scratch to see your MMM Pro discount (Short)",
+       "time": "17:30",
+       "views": 0,
+       "likes": 0,
+       "comments": 0,
+       "clicks": null,
+       "url": "https://www.youtube.com/shorts/MQs9afEHRcs"
+      },
+      {
+       "title": "No more morning analysis (Short)",
+       "time": "20:00",
+       "views": 2,
+       "likes": 0,
+       "comments": 0,
+       "clicks": null,
+       "url": "https://www.youtube.com/shorts/G9AEtkNwdww"
+      }
+     ]
+    },
+    {
+     "name": "Facebook",
+     "metric": "impressions",
+     "avg": {
+      "views": 4.8,
+      "likes": 0.0,
+      "comments": 0.0,
+      "clicks": 0.2
+     },
+     "avg_note": "7-day window 21 to 27 Nov: 10 posts; median 5.0 impressions",
+     "posts": [
+      {
+       "title": "Cyber Monday scratch card",
+       "time": "14:15",
+       "views": 2,
+       "likes": 0,
+       "comments": 0,
+       "clicks": 0,
+       "url": "https://www.facebook.com/122230347332509369/posts/122233863152509369"
+      }
+     ]
+    },
+    {
+     "name": "TikTok",
+     "metric": "views",
+     "avg": {
+      "views": 143.3,
+      "likes": 5.7,
+      "comments": 0.3,
+      "clicks": null
+     },
+     "avg_note": "7-day window 21 to 27 Nov: 3 posts; median 128 views",
+     "posts": [
+      {
+       "title": "Cyber Monday scratch card",
+       "time": "14:15",
+       "views": 54,
+       "likes": 0,
+       "comments": 0,
+       "clicks": null,
+       "url": "https://tiktok.com/@maxmaserati/video/7713225686793719046"
+      }
+     ]
+    }
+   ],
+   "best": "Best: the 14:15 Cyber Monday scratch-card post on X, 49 impressions, the highest reach of the day and level with the 27 Nov Black Friday posts (49 and 51). Its TikTok version (54 views) was the day's best TikTok, but it was well under the 27 Nov TikToks (100 to 202 views).",
+   "worst": "Worst: the 17:30 YouTube Short \"Scratch to see your MMM Pro discount\", 0 views when read, and the Facebook scratch-card post with 2 impressions and no click. Both are sale-only copy with no teaching hook, which also did worst on 27 Nov. The 20:00 Short is only 2 views after 11 hours, below the Short average.",
+   "followers": "X followers 551 (-1 since 28 Nov, 552). YouTube subscribers 628 (no change). Facebook and TikTok follower counts are not available through Buffer.",
+   "whop": "18 store visits on 28 Nov (45 on 27 Nov; 816 since 1 Nov). 0 new trials and 0 new paid members on 28 Nov. 1 new free Mastery claim (18:32 UTC). Collected on 28 Nov: $25.00 (MMM 1.0 renewal). A past-due MMM Pro monthly membership ($79.99, since 15 Nov) was canceled on 28 Nov 08:43, so past due fell from 16 to 15 and MRR from 2,178.39 to 2,098.40 on 29 Nov. The MMM 2.0 $399.99 failed renewal is still open. The open 7-day MMM Pro trial (started 23 Nov) ends 30 Nov 13:09 UTC, about 30 hours from this read.",
+   "learned": [
+    "Visits fell to 18 after Black Friday, so the sale drove one day of traffic and then dropped back.",
+    "The Cyber Monday scratch-card posts did not out-reach the earlier teaching post: X 49 vs 43 impressions for the 27 Nov teaching post, Facebook 2 vs 7, TikTok 54 vs 202 views.",
+    "The 14:15 posting slot was the only one for X, Facebook and TikTok on 28 Nov, and the 09:00 and 18:00 slots were empty."
+   ],
+   "suggestions": [
+    "Put a teaching Short back into the 09:00 slot on all channels (the 27 Nov \"5 candles, one story\" format got 202 TikTok views and 23 YouTube views); needs your OK for any scheduled change.",
+    "Cyber Monday ends Mon 30 Nov 23:59 London: queue a second and third reminder on 29 and 30 Nov that open with a teaching line and put the scratch card second.",
+    "The 7-day MMM Pro trial ends 30 Nov 13:09 UTC (about 30 hours from now): a trial-ending nudge with the Cyber Monday offer would be timely (message to the member needs your approval)."
+   ]
+  },
   {
    "date": "2026-11-27",
    "label": "Fri 27 Nov 2026 (London)",
@@ -2770,84 +2940,6 @@
    "suggestions": [
     "Check the Buffer channel connection status every morning before posts go live.",
     "Reconnect the Facebook page in Buffer."
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "label": "Tue 17 Nov 2026 (London)",
-   "source": "Buffer read 18 Nov ~08:30 Amsterdam (YouTube metrics 18 Nov 02:41 UTC, Facebook 17 Nov 21:12 UTC). 7-day average = per post, posts published 10 to 16 Nov. Whop read 18 Nov ~08:30 Amsterdam.",
-   "verdict": "Below expectation",
-   "tone": "bad",
-   "verdict_why": "Only one post went out on 17 Nov (a video to YouTube and Facebook at 21:10 London, sent live by hand), nothing on X, and no trial, sign-up or payment of any kind. Month to date (day 18 of 30): 476 Whop visits vs about 600 by today (79%, behind), 9 Pro trials vs about 3.0 (ahead), 1 new paid vs about 1.2 (on track), Free Master Class sign-ups 0 vs about 18 (behind), added monthly recurring revenue -$4.25 vs about +$96 (behind). Whop visits were 37 on 17 Nov, the best day since 9 Nov, all untagged.",
-   "channels": [
-    {
-     "name": "X",
-     "metric": "impressions",
-     "avg": {
-      "views": 44.9,
-      "likes": 0.1,
-      "comments": 0.0,
-      "clicks": 0.0
-     },
-     "avg_note": "median 40 impressions per post, 13 posts published 10 to 16 Nov",
-     "posts": []
-    },
-    {
-     "name": "YouTube",
-     "metric": "views",
-     "avg": {
-      "views": 17.6,
-      "likes": 1.2,
-      "comments": 0.0,
-      "clicks": null
-     },
-     "avg_note": "median 15 views per post, 13 posts published 10 to 16 Nov",
-     "posts": [
-      [
-       "21:10",
-       "A long wick is still only a test",
-       4,
-       2,
-       0,
-       null
-      ]
-     ]
-    },
-    {
-     "name": "Facebook",
-     "metric": "impressions",
-     "avg": {
-      "views": 5.1,
-      "likes": 0.2,
-      "comments": 0.0,
-      "clicks": 0.0
-     },
-     "avg_note": "median 5 impressions per post, 19 posts published 10 to 16 Nov",
-     "posts": [
-      [
-       "21:10",
-       "Wick or close? (reel)",
-       0,
-       0,
-       0,
-       0
-      ]
-     ]
-    }
-   ],
-   "best": "Only one post to judge. YouTube Short \"A long wick is still only a test\" (21:10) got 4 views and 2 likes, a high like rate but tiny reach, because it went live less than 3 hours before the day ended and was still early when measured.",
-   "worst": "Facebook reel \"Wick or close?\" (21:10) shows 0 impressions, but Buffer last measured it at 21:12 UTC, 2 minutes after posting, so this is a stale reading and not a real zero. The X channel had no post at all on 17 Nov.",
-   "followers": "X followers 552 (553 on 17 Nov, -1). YouTube subscribers 625 (624 on 17 Nov, +1). No Facebook follower count available through Buffer.",
-   "whop": "37 store visits on 17 Nov (7 on 16 Nov, 476 since 1 Nov; 6 so far on 18 Nov by about 07:30). 0 new trials, 0 free Mastery claims, 0 new paid, $0 collected. No new failed payment. The Pro monthly first charges from the 7 and 8 Nov trials are still past due; next attempts 18 Nov about 09:48 London, 19 Nov about 01:40, 02:52 and 03:11. Whop MRR 2,303.27 (unchanged). Paid active members 19. Pro 90-day trial (renews $219.99) ends 19 Nov 16:43 London, about 33 hours away.",
-   "learned": [
-    "The visit spike to 37 on 17 Nov came with no tagged link and no matching post reach, so we cannot say which channel sent it.",
-    "Posting by hand late in the day (21:10) gave almost no reach on the day; scheduled slots at 13:30 and 21:30 have done better.",
-    "Nothing converted from 223 visitors since 1 Nov except the trials already counted; card failure on first charges remains the main trial leak."
-   ],
-   "suggestions": [
-    "Keep Buffer slots filled every day including X: 17 Nov had no X post at all. The queue now has posts for 18 to 21 Nov, so check they publish.",
-    "Before the Pro 90-day trial ends on 19 Nov 16:43 London, consider a short check-in on how the member is finding the lessons (needs Max's OK and a send path).",
-    "216 of 223 visitors since 1 Nov are untagged: add a tagged link (utm_source) on every YouTube, Facebook and X caption so a trial can be traced to a channel."
    ]
   }
  ],
@@ -4476,6 +4568,10 @@
   {
    "date": "2026-11-27",
    "v": 45
+  },
+  {
+   "date": "2026-11-28",
+   "v": 18
   }
  ],
  "tradingview": {
@@ -5114,8 +5210,8 @@
    "launch_days": 25,
    "launch_days_up": 14,
    "launch_median_change_pct": 16,
-   "baseline_days": 113,
-   "baseline_median_change_pct": 6,
+   "baseline_days": 114,
+   "baseline_median_change_pct": 5,
    "baseline_share_up_pct": 52
   },
   "sources": [
@@ -5594,7 +5690,7 @@
     "note": "People with at least one completed Whop payment (payment.completed, includes $0 trial and free sign-ups), IP location, last 90 days, re-run 27 Nov: 63 people (4 with no country). City list complete (the city counts add up to the total). Not re-run on 28 Nov (the buyer breakdown could not be re-queried in the same form): figures are from 27 Nov. Not re-run on 28 Nov (the buyer breakdown could not be re-queried in the same form): figures are from 27 Nov."
    }
   ],
-  "as_of": "28 Nov 2026 (site); 27 Nov 2026 (buyers, store, trials)",
+  "as_of": "28 Nov 2026 (site, carried; only 21 more store visits since); 27 Nov 2026 (buyers, store, trials)",
   "note": "People counted once per range. Cities with fewer than 3 people are hidden."
  }
 }
