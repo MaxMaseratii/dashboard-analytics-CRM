@@ -1,13 +1,13 @@
 {
  "title": "MMM Marketing Hub",
- "summary": "Sat 28 Nov update. Posting resumed on 27 Nov (11 posts across X, Facebook, YouTube and TikTok) but the Buffer queue is empty again and nothing is scheduled for 28 Nov. Store visits jumped to 45 on 27 Nov (798 since 1 Nov), with 0 new trials and 0 new paid that day. Whop: 5 new paying members since 22 Nov, $327.97 collected this week vs $0 last week, MRR $2,178.39 (+$166.60 since 31 Oct). One new failed renewal of $399.99 (legacy plan, card number incorrect).",
- "updated": "Sun 29 Nov 2026, 07:27 London",
- "data_as_of": "2026-11-29 ~07:25 London",
+ "summary": "Mon 30 Nov update. A full day of 14 posts went out on 29 Nov (4 X, 5 Facebook, 2 YouTube, 3 TikTok) and today has 10 posts queued in Buffer from 09:00. Store visits were 12 on 29 Nov (828 since 1 Nov), with 0 new trials and 0 new paid members; no new payments since 28 Nov. MRR is $2,098.40. The 23 Nov MMM Pro trial ends today at 13:09 UTC, and the legacy $399.99 renewal is still past due.",
+ "updated": "Mon 30 Nov 2026, 07:29 London",
+ "data_as_of": "2026-11-30 ~07:30 London",
  "cards": [
   {
    "label": "Reach",
-   "value": "5831",
-   "sub": "views: YouTube 2644, X 2649, Facebook 538"
+   "value": "6030",
+   "sub": "views: YouTube 2674, X 2807, Facebook 549"
   },
   {
    "label": "Best post",
@@ -32,7 +32,7 @@
   },
   {
    "label": "Followers",
-   "value": "551 / 628",
+   "value": "550 / 629",
    "sub": "X followers / YouTube subscribers"
   }
  ],
@@ -1457,7 +1457,7 @@
    "video": null,
    "yt_views": 0,
    "fb_impr": 3,
-   "x_impr": 35,
+   "x_impr": 42,
    "likes": 0,
    "comments": 0
   },
@@ -1472,7 +1472,7 @@
    "video": null,
    "yt_views": 0,
    "fb_impr": 0,
-   "x_impr": 33,
+   "x_impr": 42,
    "likes": 0,
    "comments": 0
   },
@@ -1575,9 +1575,9 @@
    "facebook": "https://www.facebook.com/reel/1163898183057497/",
    "x": "https://x.com/188479184/status/2126239734749962437",
    "video": null,
-   "yt_views": 23,
-   "fb_impr": 7,
-   "x_impr": 43,
+   "yt_views": 22,
+   "fb_impr": 10,
+   "x_impr": 46,
    "likes": 1,
    "comments": 0
   },
@@ -1592,7 +1592,7 @@
    "video": null,
    "yt_views": 6,
    "fb_impr": 8,
-   "x_impr": 49,
+   "x_impr": 50,
    "likes": 0,
    "comments": 0
   },
@@ -1606,8 +1606,8 @@
    "x": "https://x.com/188479184/status/2126376022744408374",
    "video": null,
    "yt_views": 0,
-   "fb_impr": 5,
-   "x_impr": 51,
+   "fb_impr": 7,
+   "x_impr": 57,
    "likes": 0,
    "comments": 0
   },
@@ -1622,7 +1622,7 @@
    "video": null,
    "yt_views": 0,
    "fb_impr": 2,
-   "x_impr": 49,
+   "x_impr": 59,
    "likes": 0,
    "comments": 0
   },
@@ -1655,27 +1655,102 @@
    "x_impr": 0,
    "likes": 0,
    "comments": 0
+  },
+  {
+   "title": "P87_strong_close_or_weak_close",
+   "short": "P87_strong_close_or_weak_close",
+   "when": "Sun 29 Nov 09:00",
+   "status": "Published",
+   "youtube": "https://www.youtube.com/shorts/g-ivZBUvy7k",
+   "facebook": "https://www.facebook.com/reel/1941961207186505/",
+   "x": null,
+   "video": null,
+   "yt_views": 21,
+   "fb_impr": 4,
+   "x_impr": 0,
+   "likes": 1,
+   "comments": 0
+  },
+  {
+   "title": "P88_no_more_morning_analysis_plan",
+   "short": "P88_no_more_morning_analysis_plan",
+   "when": "Sun 29 Nov 13:00",
+   "status": "Published",
+   "youtube": null,
+   "facebook": "https://www.facebook.com/122230347332509369/posts/122233960322509369",
+   "x": "https://x.com/188479184/status/2127025052189102430",
+   "video": null,
+   "yt_views": 0,
+   "fb_impr": 0,
+   "x_impr": 30,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "P89_inside_day_read",
+   "short": "P89_inside_day_read",
+   "when": "Sun 29 Nov 13:30",
+   "status": "Published",
+   "youtube": "https://www.youtube.com/shorts/slCVqn27_dA",
+   "facebook": "https://www.facebook.com/reel/1480891427516458/",
+   "x": "https://x.com/188479184/status/2127032534777123020",
+   "video": null,
+   "yt_views": 10,
+   "fb_impr": 1,
+   "x_impr": 28,
+   "likes": 1,
+   "comments": 0
+  },
+  {
+   "title": "P90_up_or_down_by_1130",
+   "short": "P90_up_or_down_by_1130",
+   "when": "Sun 29 Nov 16:45",
+   "status": "Published",
+   "youtube": null,
+   "facebook": "https://www.facebook.com/122230347332509369/posts/122233976264509369",
+   "x": "https://x.com/188479184/status/2127081437991997890",
+   "video": null,
+   "yt_views": 0,
+   "fb_impr": 1,
+   "x_impr": 39,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "P91_what_do_you_mark_first_poll",
+   "short": "P91_what_do_you_mark_first_poll",
+   "when": "Sun 29 Nov 19:30",
+   "status": "Published",
+   "youtube": null,
+   "facebook": "https://www.facebook.com/122230347332509369/posts/122233993118509369",
+   "x": "https://x.com/188479184/status/2127123077062418456",
+   "video": null,
+   "yt_views": 0,
+   "fb_impr": 0,
+   "x_impr": 25,
+   "likes": 0,
+   "comments": 0
   }
  ],
  "channels": [
   {
    "name": "YouTube",
-   "value": 2644,
+   "value": 2674,
    "meta": "views"
   },
   {
    "name": "X",
-   "value": 2649,
+   "value": 2807,
    "meta": "impressions"
   },
   {
    "name": "Facebook",
-   "value": 538,
+   "value": 549,
    "meta": "impressions"
   }
  ],
  "engagement": {
-  "likes": 108,
+  "likes": 110,
   "comments": 20,
   "clicks": 13
  },
@@ -1855,6 +1930,10 @@
   {
    "date": "2026-11-28",
    "v": 18
+  },
+  {
+   "date": "2026-11-29",
+   "v": 12
   }
  ],
  "pipeline": [
@@ -1917,16 +1996,10 @@
    "danger"
   ],
   [
-   "Trialist, MMM Pro monthly (past due)",
-   "First $79.99 charge after the 8 Nov trial failed 15 Nov 21:32 (insufficient funds) and is still past due. A card-update note needs Max's approval.",
-   "Past due",
-   "danger"
-  ],
-  [
    "Trialist, MMM Pro 7-day",
-   "Trial from 23 Nov 13:09 ends Mon 30 Nov 13:09 (renewal $79.99). Not within 48 hours.",
-   "Trial open",
-   "warning"
+   "Trial from 23 Nov 13:09 UTC ends today, Mon 30 Nov 13:09 UTC (renewal $79.99). Within 48 hours.",
+   "Ends today",
+   "danger"
   ],
   [
    "Buyer, MMM Pro $47.99 (24 Nov)",
@@ -1996,7 +2069,7 @@
  "scoreboard": {
   "title": "Targets vs results",
   "window": "1 to 30 Nov 2026",
-  "day": 29,
+  "day": 30,
   "days": 30,
   "note": "These are targets we are aiming for, not forecasts. Actuals come from Whop (read-only) and are counts only. Wise payers on 100% codes count as paid.",
   "baselines": [
@@ -2021,16 +2094,16 @@
    {
     "label": "Whop page visits",
     "target": "1,000+",
-    "prorated": 966.7,
-    "actual": 816,
+    "prorated": 1000.0,
+    "actual": 828,
     "unit": "",
-    "pct": 82,
+    "pct": 83,
     "status": "On track"
    },
    {
     "label": "Free Master Class sign-ups",
     "target": "30 (target)",
-    "prorated": 29.0,
+    "prorated": 30.0,
     "actual": 0,
     "unit": "",
     "pct": 0,
@@ -2039,7 +2112,7 @@
    {
     "label": "Pro trials started",
     "target": "5 to 10",
-    "prorated": 4.8,
+    "prorated": 5.0,
     "actual": 10,
     "unit": "",
     "pct": 100,
@@ -2057,7 +2130,7 @@
    {
     "label": "New paying members",
     "target": "2 to 3",
-    "prorated": 1.9,
+    "prorated": 2.0,
     "actual": 7,
     "unit": "",
     "pct": 100,
@@ -2066,7 +2139,7 @@
    {
     "label": "Added recurring revenue",
     "target": "+$160 to $240 a month",
-    "prorated": 154.7,
+    "prorated": 160.0,
     "actual": 86.61,
     "unit": "$",
     "pct": 54,
@@ -2209,11 +2282,11 @@
   ]
  ],
  "next_moves": [
-  "Approve a plan so the Buffer queue is refilled: nothing is scheduled after the 27 Nov posts.",
+  "Cyber Monday ends tonight, 30 Nov 23:59 London: keep the scratch-card links in the last posts of the day.",
   "Instagram is not a connected channel in Buffer; connect it if you want Reels posted there.",
   "Check why the tagged Black Friday links (utm_source 609, 610, 611) show no visits in Whop yet, so sales can be credited to a channel.",
-  "Review a card-update note for the failed $399.99 legacy renewal (27 Nov) and the one $79.99 Pro first charge still past due; check the 24 Nov $47.99 sale and the 25 Nov 100% code sign-ups for card testing.",
-  "Keep answering real replies within 24 hours. Lead X with a number and YouTube with a plain myth or contrast title."
+  "Review a card-update note for the failed $399.99 legacy renewal (27 Nov) and a trial-ending nudge for the trial that ends today 13:09 UTC.",
+  "Facebook delivers 0 to 4 impressions per post: test a shorter format or fewer posts there. Keep the 09:00 one-candle teaching question, it was the best slot on YouTube and TikTok on 29 Nov."
  ],
  "links": {
   "site": "https://www.maxmaserati.com",
@@ -2222,6 +2295,208 @@
  },
  "footer": "Education only. Not financial advice. Hypothetical results based on past data. Past results don't guarantee future results.",
  "daily_reports": [
+  {
+   "date": "2026-11-29",
+   "label": "Sun 29 Nov 2026 (London)",
+   "source": "Buffer metrics read 30 Nov ~07:30 London (Buffer refreshes about daily; X numbers from the X API are fresher; YouTube views from the public Shorts pages; the 19:30 posts were only about 12 hours old). 7-day average = per post, posts published 22 to 28 Nov. Whop read 30 Nov.",
+   "verdict": "Below expectation on sales, mixed on reach: 14 posts, no new trials or paid",
+   "tone": "warn",
+   "verdict_why": "Posting was back to a full day: 14 posts (4 X, 5 Facebook, 2 YouTube, 3 TikTok). YouTube beat its average (21 and 10 views vs about 7.5 per Short) and TikTok was near its average (163, 109 and 50 views vs about 122). X was under (25 to 39 impressions per post vs about 53 per post in the 22 to 28 Nov window) and Facebook was far under (0 to 4 impressions per post vs about 6.8). Store visits were 12 (18 on 28 Nov), with 0 new trials and 0 new paid members. Targets pace (day 30 of 30): visits 828 vs 1,000+ target (behind), trials 10 vs 5 to 10 (on target), trial to paid 42.9% vs about 33% (ahead), new paying members 7 vs 2 to 3 (ahead), added recurring revenue +$86.61 vs +$160 to $240 (behind), Free Master Class sign-ups 0 vs 30 (behind).",
+   "channels": [
+    {
+     "name": "X",
+     "metric": "impressions",
+     "avg": {
+      "views": 53.0,
+      "likes": 0.2,
+      "comments": 0.0,
+      "clicks": 0.0
+     },
+     "avg_note": "7-day window 22 to 28 Nov: 4 posts; median 53.5 impressions",
+     "posts": [
+      {
+       "title": "No more morning analysis: plan it in the Game Plan Builder",
+       "time": "13:00",
+       "views": 30,
+       "likes": 0,
+       "comments": 0,
+       "clicks": 0,
+       "url": "https://x.com/188479184/status/2127025052189102430"
+      },
+      {
+       "title": "Inside day is not a day with no read",
+       "time": "13:30",
+       "views": 28,
+       "likes": 0,
+       "comments": 0,
+       "clicks": 0,
+       "url": "https://x.com/188479184/status/2127032534777123020"
+      },
+      {
+       "title": "Up or down by 11:30 ET? (NQ coin flip)",
+       "time": "16:45",
+       "views": 39,
+       "likes": 0,
+       "comments": 0,
+       "clicks": 0,
+       "url": "https://x.com/188479184/status/2127081437991997890"
+      },
+      {
+       "title": "What do you mark first before the open? (poll)",
+       "time": "19:30",
+       "views": 25,
+       "likes": 0,
+       "comments": 0,
+       "clicks": 0,
+       "url": "https://x.com/188479184/status/2127123077062418456"
+      }
+     ]
+    },
+    {
+     "name": "YouTube",
+     "metric": "views",
+     "avg": {
+      "views": 7.5,
+      "likes": 0.0,
+      "comments": 0.0,
+      "clicks": null
+     },
+     "avg_note": "7-day window 22 to 28 Nov: 4 posts; median 4.0 views",
+     "posts": [
+      {
+       "title": "Strong close or weak close? (top 25%)",
+       "time": "09:00",
+       "views": 21,
+       "likes": 0,
+       "comments": 0,
+       "clicks": null,
+       "url": "https://www.youtube.com/shorts/g-ivZBUvy7k"
+      },
+      {
+       "title": "Inside day is not a day with no read",
+       "time": "13:30",
+       "views": 10,
+       "likes": 0,
+       "comments": 0,
+       "clicks": null,
+       "url": "https://www.youtube.com/shorts/slCVqn27_dA"
+      }
+     ]
+    },
+    {
+     "name": "Facebook",
+     "metric": "impressions",
+     "avg": {
+      "views": 6.8,
+      "likes": 0.0,
+      "comments": 0.0,
+      "clicks": 0.2
+     },
+     "avg_note": "7-day window 22 to 28 Nov: 4 posts; median 7.5 impressions",
+     "posts": [
+      {
+       "title": "Strong close or weak close? (top 25%)",
+       "time": "09:00",
+       "views": 4,
+       "likes": 1,
+       "comments": 0,
+       "clicks": 0,
+       "url": "https://www.facebook.com/reel/1941961207186505/"
+      },
+      {
+       "title": "No more morning analysis: plan it in the Game Plan Builder",
+       "time": "13:00",
+       "views": 0,
+       "likes": 0,
+       "comments": 0,
+       "clicks": 0,
+       "url": "https://www.facebook.com/122230347332509369/posts/122233960322509369"
+      },
+      {
+       "title": "Inside day is not a day with no read",
+       "time": "13:30",
+       "views": 1,
+       "likes": 1,
+       "comments": 0,
+       "clicks": 0,
+       "url": "https://www.facebook.com/reel/1480891427516458/"
+      },
+      {
+       "title": "Up or down by 11:30 ET? (NQ coin flip)",
+       "time": "16:45",
+       "views": 1,
+       "likes": 0,
+       "comments": 0,
+       "clicks": 0,
+       "url": "https://www.facebook.com/122230347332509369/posts/122233976264509369"
+      },
+      {
+       "title": "What do you mark first before the open? (poll)",
+       "time": "19:30",
+       "views": 0,
+       "likes": 0,
+       "comments": 0,
+       "clicks": 0,
+       "url": "https://www.facebook.com/122230347332509369/posts/122233993118509369"
+      }
+     ]
+    },
+    {
+     "name": "TikTok",
+     "metric": "views",
+     "avg": {
+      "views": 122.0,
+      "likes": 4.2,
+      "comments": 0.2,
+      "clicks": null
+     },
+     "avg_note": "7-day window 22 to 28 Nov: 4 posts; median 115.5 views",
+     "posts": [
+      {
+       "title": "Strong close or weak close? (top 25%)",
+       "time": "09:00",
+       "views": 163,
+       "likes": 10,
+       "comments": 0,
+       "clicks": null,
+       "url": "https://tiktok.com/@maxmaserati/video/7713514625274219782"
+      },
+      {
+       "title": "No more morning analysis: plan it in the Game Plan Builder",
+       "time": "13:00",
+       "views": 50,
+       "likes": 0,
+       "comments": 0,
+       "clicks": null,
+       "url": "https://tiktok.com/@maxmaserati/video/7713577805610519809"
+      },
+      {
+       "title": "Inside day is not a day with no read",
+       "time": "13:30",
+       "views": 109,
+       "likes": 6,
+       "comments": 0,
+       "clicks": null,
+       "url": "https://tiktok.com/@maxmaserati/video/7713585099408739585"
+      }
+     ]
+    }
+   ],
+   "best": "Best: the 09:00 \"Strong close or weak close? Check the top 25%\" post. On TikTok it got 163 views and 10 likes, the best TikTok of the day, and on YouTube it got 21 views, the best Short in the last week (average about 7.5). It opens with a quick question about one candle and has no sale copy, the same pattern as the 27 Nov teaching Short (23 views).",
+   "worst": "Worst: the Facebook posts at 13:00 and 19:30 with 0 impressions each (the 16:45 and 13:30 ones got 1), and the 19:30 poll on X with 25 impressions, the lowest X post of the day. Facebook has now been under 8 impressions per post for a week, so it is not carrying reach. The 13:00 \"No more morning analysis\" post is the weakest on TikTok (50 views vs about 122), it is the message-led one rather than a candle teaching hook.",
+   "followers": "X followers 550 (-1 since 29 Nov, 551). YouTube subscribers 629 (+1, 628 before). Facebook and TikTok follower counts are not available through Buffer.",
+   "whop": "12 store visits on 29 Nov (18 on 28 Nov; 828 since 1 Nov). 0 new trials and 0 new paid members, and no new payments or failed payments since 28 Nov. MRR is 2,098.40 (unchanged). Urgent: the open MMM Pro trial that started 23 Nov 13:09 UTC ends today, 30 Nov 13:09 UTC, and renews at $79.99 if the card works; the MMM 2.0 $399.99 renewal that failed on 27 Nov is still past due.",
+   "learned": [
+    "Teaching posts with a one-candle question out-reach the sale and message posts on YouTube and TikTok again (163 and 21 views at 09:00 vs 50 TikTok views for the 13:00 message post).",
+    "Visits stayed low (12) even with a full posting day, so reach on these channels is not yet turning into store traffic; no tagged visit has come through the 609 to 611 codes.",
+    "Facebook delivered 0 to 4 impressions per post, so its share of the daily effort is returning very little."
+   ],
+   "suggestions": [
+    "Keep the 09:00 slot for a one-candle teaching question on all channels, since it was the best slot on YouTube and TikTok; any change to scheduled posts needs your OK.",
+    "Cyber Monday ends tonight at 23:59 London: a last-hours teaching post with the scratch card as the second line, and a trial-ending nudge for the 13:09 UTC trial (a message to the member needs your approval).",
+    "Test a shorter Facebook post with a clear first line or move Facebook to the stronger slots only (09:00 and 13:30), to see whether 0 to 4 impressions is a format or timing problem."
+   ]
+  },
   {
    "date": "2026-11-28",
    "label": "Sat 28 Nov 2026 (London)",
@@ -2841,105 +3116,6 @@
     "Reconnect the Facebook page in Buffer today (Buffer, Channels, Facebook page, reconnect); until then the Facebook slots fail.",
     "Add a tagged link (utm_source=youtube, facebook or x) to every caption so the next trial can be traced to a channel.",
     "Send a card-update note to the five past-due first charges (needs Max's OK and a send path); the card-expired one has a retry on 21 Nov about 02:02."
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "label": "Wed 18 Nov 2026 (London)",
-   "source": "Backfilled 20 Nov from Buffer (X metrics updated 19 Nov 18:03 UTC, YouTube 20 Nov 02:34 UTC) and Whop. 7-day average = per post, posts published 11 to 17 Nov.",
-   "verdict": "Below expectation",
-   "tone": "bad",
-   "verdict_why": "Three X posts and two YouTube Shorts went out on 18 Nov, but both Facebook posts (09:00 and 13:30) failed because Buffer lost authorization for the Facebook page. Reach stayed low (X 31 to 39 impressions per post, YouTube 10 to 11 views, 1 like in total on YouTube, none on X), no comment, no click. Whop had 11 visits, no new trial, sign-up or payment.",
-   "channels": [
-    {
-     "name": "X",
-     "metric": "impressions",
-     "avg": {
-      "views": 47.5,
-      "likes": 0.1,
-      "comments": 0.0,
-      "clicks": 0.0
-     },
-     "avg_note": "median 40 impressions per post, 11 posts published 11 to 17 Nov",
-     "posts": [
-      [
-       "09:01",
-       "Inside day, top-half close: which side breaks next? (chart question)",
-       37,
-       0,
-       0,
-       0
-      ],
-      [
-       "18:03",
-       "Answer: the high (78.3% stat)",
-       31,
-       0,
-       0,
-       0
-      ],
-      [
-       "21:30",
-       "494 points never came back (video)",
-       39,
-       0,
-       0,
-       0
-      ]
-     ]
-    },
-    {
-     "name": "YouTube",
-     "metric": "views",
-     "avg": {
-      "views": 17.7,
-      "likes": 1.2,
-      "comments": 0.0,
-      "clicks": null
-     },
-     "avg_note": "median 15 views per post, 12 posts published 11 to 17 Nov",
-     "posts": [
-      [
-       "13:30",
-       "A new high is not a win if it closes back inside",
-       11,
-       1,
-       0,
-       null
-      ],
-      [
-       "21:30",
-       "A gap after a close is not the same as the close",
-       10,
-       0,
-       0,
-       null
-      ]
-     ]
-    },
-    {
-     "name": "Facebook",
-     "metric": "impressions",
-     "avg": {
-      "views": 4.6,
-      "likes": 0.2,
-      "comments": 0.0,
-      "clicks": 0.0
-     },
-     "avg_note": "median 4.5 impressions per post, 16 posts published 11 to 17 Nov",
-     "posts": []
-    }
-   ],
-   "best": "YouTube Short \"A new high is not a win if it closes back inside\" (13:30): 11 views and 1 like, the only like of the day across channels. Reach was typical, not special.",
-   "worst": "Facebook: both slots failed with \"Buffer has lost authorization\", so zero Facebook posts. Among live posts, YouTube \"A gap after a close is not the same as the close\" got 10 views and 0 likes, the lowest.",
-   "followers": "X followers 552 and YouTube subscribers 625 on 18 Nov (no change on 20 Nov). No Facebook follower count available.",
-   "whop": "11 store visits on 18 Nov. 0 new trials, 0 new paid, $0 collected. Whop MRR 2,303.27 (18 Nov).",
-   "learned": [
-    "The Facebook channel went silent on 18 Nov because of lost authorization, and it was not caught for two days."
-   ],
-   "suggestions": [
-    "Check the Buffer channel connection status every morning before posts go live.",
-    "Reconnect the Facebook page in Buffer."
    ]
   }
  ],
@@ -4572,6 +4748,10 @@
   {
    "date": "2026-11-28",
    "v": 18
+  },
+  {
+   "date": "2026-11-29",
+   "v": 12
   }
  ],
  "tradingview": {
@@ -5210,9 +5390,9 @@
    "launch_days": 25,
    "launch_days_up": 14,
    "launch_median_change_pct": 16,
-   "baseline_days": 114,
-   "baseline_median_change_pct": 5,
-   "baseline_share_up_pct": 52
+   "baseline_days": 115,
+   "baseline_median_change_pct": 3,
+   "baseline_share_up_pct": 51
   },
   "sources": [
    {
@@ -5690,7 +5870,7 @@
     "note": "People with at least one completed Whop payment (payment.completed, includes $0 trial and free sign-ups), IP location, last 90 days, re-run 27 Nov: 63 people (4 with no country). City list complete (the city counts add up to the total). Not re-run on 28 Nov (the buyer breakdown could not be re-queried in the same form): figures are from 27 Nov. Not re-run on 28 Nov (the buyer breakdown could not be re-queried in the same form): figures are from 27 Nov."
    }
   ],
-  "as_of": "28 Nov 2026 (site, carried; only 21 more store visits since); 27 Nov 2026 (buyers, store, trials)",
+  "as_of": "28 Nov 2026 (site, carried; 34 more store visits since); 27 Nov 2026 (buyers, store, trials). Not re-queried 30 Nov: no new payments since 28 Nov.",
   "note": "People counted once per range. Cities with fewer than 3 people are hidden."
  }
 }
