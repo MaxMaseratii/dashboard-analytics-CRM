@@ -1,13 +1,13 @@
 {
  "title": "MMM Marketing Hub",
- "summary": "Mon 30 Nov update. A full day of 14 posts went out on 29 Nov (4 X, 5 Facebook, 2 YouTube, 3 TikTok) and today has 10 posts queued in Buffer from 09:00. Store visits were 12 on 29 Nov (828 since 1 Nov), with 0 new trials and 0 new paid members; no new payments since 28 Nov. MRR is $2,098.40. The 23 Nov MMM Pro trial ends today at 13:09 UTC, and the legacy $399.99 renewal is still past due.",
- "updated": "Mon 30 Nov 2026, 07:29 London",
- "data_as_of": "2026-11-30 ~07:30 London",
+ "summary": "Fri 4 Dec update. Posting ran every day from 30 Nov to 3 Dec (6 to 11 posts a day across X, Facebook, YouTube and TikTok). Store visits were 24 on 3 Dec (975 since 1 Nov), with no new trials and no new paid members that day. The 23 Nov MMM Pro trial converted to a paid $79.99 monthly membership on 30 Nov, so trial to paid is 4 of 8 matured trials. MRR is $2,145.51. The legacy $399.99 renewal that failed on 27 Nov is still open.",
+ "updated": "Fri 4 Dec 2026, 07:39 London",
+ "data_as_of": "2026-12-04 ~07:45 London",
  "cards": [
   {
    "label": "Reach",
-   "value": "6030",
-   "sub": "views: YouTube 2674, X 2807, Facebook 549"
+   "value": "6661",
+   "sub": "views: YouTube 2768, X 3295, Facebook 598"
   },
   {
    "label": "Best post",
@@ -16,23 +16,23 @@
   },
   {
    "label": "Revenue this week",
-   "value": "$328",
-   "sub": "vs $0 last week (+0%)"
+   "value": "$130",
+   "sub": "vs $328 last week (-60%)"
   },
   {
    "label": "At risk",
-   "value": "$479.98",
-   "sub": "in failed first charges, 2 still open",
+   "value": "$399.99",
+   "sub": "in failed first charges, 1 still open",
    "tone": "danger"
   },
   {
    "label": "New paid",
-   "value": "5",
-   "sub": "5 since 22 Nov: 2 on 24 Nov, 2 on 25 Nov (promo codes, count as paid) and 1 on 26 Nov"
+   "value": "1",
+   "sub": "1 since 29 Nov: the 23 Nov Pro trial paid on 30 Nov 13:10 UTC"
   },
   {
    "label": "Followers",
-   "value": "550 / 629",
+   "value": "552 / 629",
    "sub": "X followers / YouTube subscribers"
   }
  ],
@@ -1730,27 +1730,297 @@
    "x_impr": 25,
    "likes": 0,
    "comments": 0
+  },
+  {
+   "title": "Candle, swing or zone: which do you read first?",
+   "short": "candle swing zone",
+   "when": "Mon 30 Nov 09:01",
+   "status": "Published",
+   "youtube": null,
+   "facebook": "https://www.facebook.com/reel/1192199943468587/",
+   "x": null,
+   "video": null,
+   "yt_views": 0,
+   "fb_impr": 6,
+   "x_impr": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "Strong close: does the next day take the high?",
+   "short": "strong close",
+   "when": "Mon 30 Nov 11:02",
+   "status": "Published",
+   "youtube": "https://www.youtube.com/shorts/3CnfU0XaP8s",
+   "facebook": "https://www.facebook.com/reel/1437837571665594/",
+   "x": "https://x.com/188479184/status/2127357503482593613",
+   "video": null,
+   "yt_views": 21,
+   "fb_impr": 4,
+   "x_impr": 65,
+   "likes": 1,
+   "comments": 0
+  },
+  {
+   "title": "One candle took both sides. Who won?",
+   "short": "outside candle",
+   "when": "Mon 30 Nov 13:31",
+   "status": "Published",
+   "youtube": "https://www.youtube.com/shorts/5T4ndk4GQ68",
+   "facebook": "https://www.facebook.com/reel/1162078400020538/",
+   "x": "https://x.com/188479184/status/2127394990309396569",
+   "video": null,
+   "yt_views": 8,
+   "fb_impr": 2,
+   "x_impr": 28,
+   "likes": 2,
+   "comments": 0
+  },
+  {
+   "title": "Does the 9:30 candle change the odds?",
+   "short": "9:30 odds",
+   "when": "Mon 30 Nov 16:45",
+   "status": "Published",
+   "youtube": null,
+   "facebook": "https://www.facebook.com/122230347332509369/posts/122234086922509369",
+   "x": "https://x.com/188479184/status/2127443893545234713",
+   "video": null,
+   "yt_views": 0,
+   "fb_impr": 1,
+   "x_impr": 32,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "Did today close inside yesterday's range?",
+   "short": "inside close",
+   "when": "Mon 30 Nov 18:04",
+   "status": "Published",
+   "youtube": null,
+   "facebook": "https://www.facebook.com/122230347332509369/posts/122234092826509369",
+   "x": "https://x.com/188479184/status/2127463777507430759",
+   "video": null,
+   "yt_views": 0,
+   "fb_impr": 2,
+   "x_impr": 47,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "By 10:00 ET, is the NY morning high or low already in?",
+   "short": "NY high/low",
+   "when": "Mon 30 Nov 19:31",
+   "status": "Published",
+   "youtube": null,
+   "facebook": "https://www.facebook.com/122230347332509369/posts/122234100206509369",
+   "x": null,
+   "video": null,
+   "yt_views": 0,
+   "fb_impr": 0,
+   "x_impr": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "Same red day, two very different odds",
+   "short": "same red day",
+   "when": "Tue 1 Dec 09:02",
+   "status": "Published",
+   "youtube": "https://www.youtube.com/shorts/vDpMAaJqBRE",
+   "facebook": "https://www.facebook.com/reel/2960387204326160/",
+   "x": null,
+   "video": null,
+   "yt_views": 17,
+   "fb_impr": 4,
+   "x_impr": 0,
+   "likes": 1,
+   "comments": 0
+  },
+  {
+   "title": "Did sell demand end on the green day?",
+   "short": "green day",
+   "when": "Tue 1 Dec 13:31",
+   "status": "Published",
+   "youtube": "https://www.youtube.com/shorts/V7wlDtxwdX8",
+   "facebook": "https://www.facebook.com/reel/1168962238908178/",
+   "x": "https://x.com/188479184/status/2127757504939446708",
+   "video": null,
+   "yt_views": 21,
+   "fb_impr": 3,
+   "x_impr": 43,
+   "likes": 1,
+   "comments": 0
+  },
+  {
+   "title": "Does the opening range break once or both ways?",
+   "short": "opening range",
+   "when": "Tue 1 Dec 16:45",
+   "status": "Published",
+   "youtube": null,
+   "facebook": "https://www.facebook.com/122230347332509369/posts/122234190626509369",
+   "x": "https://x.com/188479184/status/2127806315397353887",
+   "video": null,
+   "yt_views": 0,
+   "fb_impr": 8,
+   "x_impr": 41,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "Name this candle (NQ daily, 19 Nov)",
+   "short": "name candle",
+   "when": "Tue 1 Dec 19:31",
+   "status": "Published",
+   "youtube": null,
+   "facebook": "https://www.facebook.com/122230347332509369/posts/122234202008509369",
+   "x": "https://x.com/188479184/status/2127848071228768412",
+   "video": null,
+   "yt_views": 0,
+   "fb_impr": 2,
+   "x_impr": 50,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "Half of all NQ days go nowhere. Did today?",
+   "short": "nowhere days",
+   "when": "Wed 2 Dec 09:03",
+   "status": "Published",
+   "youtube": "https://www.youtube.com/watch?v=3N8tXaKrcO0",
+   "facebook": "https://www.facebook.com/reel/1058839593910396/",
+   "x": null,
+   "video": null,
+   "yt_views": 9,
+   "fb_impr": 1,
+   "x_impr": 0,
+   "likes": 1,
+   "comments": 0
+  },
+  {
+   "title": "Seven NQ daily candles: how many can you name?",
+   "short": "7 candles",
+   "when": "Wed 2 Dec 13:31",
+   "status": "Published",
+   "youtube": "https://www.youtube.com/watch?v=8UsHBlKaErA",
+   "facebook": "https://www.facebook.com/reel/1829596984970877/",
+   "x": "https://x.com/188479184/status/2128119852929814594",
+   "video": null,
+   "yt_views": 10,
+   "fb_impr": 2,
+   "x_impr": 50,
+   "likes": 1,
+   "comments": 0
+  },
+  {
+   "title": "Does a BC+ at 10:00 point the way?",
+   "short": "BC+ 10:00",
+   "when": "Wed 2 Dec 16:45",
+   "status": "Published",
+   "youtube": null,
+   "facebook": "https://www.facebook.com/122230347332509369/posts/122234290370509369",
+   "x": "https://x.com/188479184/status/2128168708778381591",
+   "video": null,
+   "yt_views": 0,
+   "fb_impr": 4,
+   "x_impr": 38,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "After a strong bearish close, how often does the next day take the low?",
+   "short": "bear close stat",
+   "when": "Wed 2 Dec 19:31",
+   "status": "Published",
+   "youtube": null,
+   "facebook": "https://www.facebook.com/122230347332509369/posts/122234305010509369",
+   "x": null,
+   "video": null,
+   "yt_views": 0,
+   "fb_impr": 1,
+   "x_impr": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "NQ breaks up more often than down. So why mid November?",
+   "short": "breaks up",
+   "when": "Thu 3 Dec 09:03",
+   "status": "Published",
+   "youtube": "https://www.youtube.com/shorts/YteCtK1BGcE",
+   "facebook": "https://www.facebook.com/reel/2677813462668469/",
+   "x": null,
+   "video": null,
+   "yt_views": 4,
+   "fb_impr": 6,
+   "x_impr": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "It took yesterday's high, then closed below yesterday's low",
+   "short": "C2 bearish",
+   "when": "Thu 3 Dec 13:31",
+   "status": "Published",
+   "youtube": "https://www.youtube.com/shorts/VQ1tSsGUCiQ",
+   "facebook": "https://www.facebook.com/reel/1208318334877098/",
+   "x": "https://x.com/188479184/status/2128482242691281308",
+   "video": null,
+   "yt_views": 4,
+   "fb_impr": 2,
+   "x_impr": 39,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "Do opening gaps get touched again?",
+   "short": "opening gaps",
+   "when": "Thu 3 Dec 16:45",
+   "status": "Published",
+   "youtube": null,
+   "facebook": "https://www.facebook.com/122230347332509369/posts/122234392940509369",
+   "x": "https://x.com/188479184/status/2128531075047551236",
+   "video": null,
+   "yt_views": 0,
+   "fb_impr": 1,
+   "x_impr": 28,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "title": "News rule check: trade news days or sit out?",
+   "short": "news rule",
+   "when": "Thu 3 Dec 19:30",
+   "status": "Published",
+   "youtube": null,
+   "facebook": "https://www.facebook.com/122230347332509369/posts/122234404652509369",
+   "x": "https://x.com/188479184/status/2128572836478398837",
+   "video": null,
+   "yt_views": 0,
+   "fb_impr": 0,
+   "x_impr": 27,
+   "likes": 0,
+   "comments": 0
   }
  ],
  "channels": [
   {
    "name": "YouTube",
-   "value": 2674,
+   "value": 2768,
    "meta": "views"
   },
   {
    "name": "X",
-   "value": 2807,
+   "value": 3295,
    "meta": "impressions"
   },
   {
    "name": "Facebook",
-   "value": 549,
+   "value": 598,
    "meta": "impressions"
   }
  ],
  "engagement": {
-  "likes": 110,
+  "likes": 117,
   "comments": 20,
   "clicks": 13
  },
@@ -1934,43 +2204,59 @@
   {
    "date": "2026-11-29",
    "v": 12
+  },
+  {
+   "date": "2026-11-30",
+   "v": 53
+  },
+  {
+   "date": "2026-12-01",
+   "v": 18
+  },
+  {
+   "date": "2026-12-02",
+   "v": 52
+  },
+  {
+   "date": "2026-12-03",
+   "v": 24
   }
  ],
  "pipeline": [
   [
    "Free sign-ups (since 1 Nov)",
-   "6",
-   "Free Mastery claims: 6 (last two on 15 Nov, none since); Free Master Class sign-ups 0 (173 all time, last in July)"
+   "8",
+   "Free Mastery claims: 8 (latest 1 Dec 00:50 UTC); Free Master Class sign-ups 0 (173 all time, last in July)"
   ],
   [
    "New trials (since 1 Nov)",
    "10",
-   "MMM Pro 10 (latest 23 Nov 13:09), Perfect Entry 2, MMM 1"
+   "MMM Pro 10 (latest 23 Nov 13:09), Perfect Entry 2, MMM 1. None new since 23 Nov"
   ],
   [
    "Trial ending within 48 hours",
    "0",
-   "Next trial ends Mon 30 Nov 13:09 (MMM Pro 7-day, $79.99 renewal), about 54 hours from 28 Nov 07:30: it enters the 48-hour window later today"
+   "No card trial is open. The other trialing memberships are promo free periods or old"
   ],
   [
    "Trial moved to paid",
-   "3",
-   "1 Nov trial (100% promo via Wise, 8 Nov), 16 Nov trial (paid $47.99 on 24 Nov), 7 Nov yearly trial (replaced by a $0 promo membership on 25 Nov): 3 of 7 matured trials"
+   "4",
+   "1 Nov trial (100% promo via Wise, 8 Nov), 16 Nov trial (paid $47.99 on 24 Nov), 7 Nov yearly trial (replaced by a $0 promo membership on 25 Nov), 23 Nov trial (paid $79.99 on 30 Nov): 4 of 8 matured trials"
   ],
   [
    "New paying members (since 1 Nov)",
-   "7",
-   "2 by 22 Nov plus 5 since: 24 Nov $47.99 and $79.99, 25 Nov $0 yearly promo and 100% 90-day code, 26 Nov $79.99"
+   "8",
+   "7 by 29 Nov plus 1 on 30 Nov: the 23 Nov Pro trial paid $79.99 (card)"
   ],
   [
    "Past due",
-   "2",
-   "Recent: MMM Pro monthly $79.99 since 15 Nov and a legacy $399.99 renewal since 27 Nov. Whop also lists 14 old legacy memberships as past due (16 in total)"
+   "14",
+   "All 14 are legacy MMM 2.0 memberships, including the $399.99 renewal that failed on 27 Nov (card number incorrect). Whop listed 15 on 29 Nov"
   ],
   [
    "Paid active",
-   "22",
-   "Derived: 19 on 22 Nov plus 3 new card-paying members. MRR 2,178.39 on 28 Nov (2,011.79 on 31 Oct)"
+   "23",
+   "Derived: 22 on 30 Nov plus the 23 Nov trial that converted. MRR 2,145.51 on 4 Dec (2,011.79 on 31 Oct)"
   ],
   [
    "Blocked or failed checkouts (24 to 25 Nov)",
@@ -1996,10 +2282,10 @@
    "danger"
   ],
   [
-   "Trialist, MMM Pro 7-day",
-   "Trial from 23 Nov 13:09 UTC ends today, Mon 30 Nov 13:09 UTC (renewal $79.99). Within 48 hours.",
-   "Ends today",
-   "danger"
+   "Buyer, MMM Pro $79.99 (30 Nov)",
+   "The 23 Nov 7-day trial converted: first card charge succeeded 30 Nov 13:10 UTC. A welcome or thank-you note needs Max's approval.",
+   "New paid",
+   "success"
   ],
   [
    "Buyer, MMM Pro $47.99 (24 Nov)",
@@ -2016,30 +2302,18 @@
  ],
  "revenue": {
   "this_week": {
-   "label": "22 to 28 Nov (so far)",
+   "label": "29 Nov to 4 Dec (so far)",
+   "usd": 129.99,
+   "renewals": 2
+  },
+  "last_week": {
+   "label": "22 to 28 Nov",
    "usd": 327.97,
    "renewals": 4
   },
-  "last_week": {
-   "label": "15 to 21 Nov",
-   "usd": 0.0,
-   "renewals": 0
-  },
-  "change": "+$327.97 (+0%)",
-  "not_collected": 479.98,
+  "change": "-$197.98 (-60%)",
+  "not_collected": 399.99,
   "failed": [
-   {
-    "product": "MMM Pro (monthly)",
-    "usd": 79.99,
-    "date": "2026-11-15",
-    "reason": "first charge after the 8 Nov trial failed on 15 Nov 21:32 (card insufficient funds); past due, next attempt 19 Nov about 03:11 London."
-   },
-   {
-    "product": "MMM Pro (90-day)",
-    "usd": 219.99,
-    "date": "2026-11-19",
-    "reason": "first charge after the 12 Nov 90-day trial failed on 19 Nov 16:44 London (card expired); membership canceled 21 Nov 23:00 London"
-   },
    {
     "product": "MMM (monthly)",
     "usd": 45.0,
@@ -2095,9 +2369,9 @@
     "label": "Whop page visits",
     "target": "1,000+",
     "prorated": 1000.0,
-    "actual": 828,
+    "actual": 975,
     "unit": "",
-    "pct": 83,
+    "pct": 98,
     "status": "On track"
    },
    {
@@ -2122,7 +2396,7 @@
     "label": "Trial to paid",
     "target": "about 33%",
     "prorated": 33,
-    "actual": 42.9,
+    "actual": 50.0,
     "unit": "%",
     "pct": 100,
     "status": "Ahead"
@@ -2131,7 +2405,7 @@
     "label": "New paying members",
     "target": "2 to 3",
     "prorated": 2.0,
-    "actual": 7,
+    "actual": 8,
     "unit": "",
     "pct": 100,
     "status": "Ahead"
@@ -2140,10 +2414,10 @@
     "label": "Added recurring revenue",
     "target": "+$160 to $240 a month",
     "prorated": 160.0,
-    "actual": 86.61,
+    "actual": 133.72,
     "unit": "$",
-    "pct": 54,
-    "status": "Behind"
+    "pct": 84,
+    "status": "On track"
    }
   ],
   "channels": [
@@ -2159,8 +2433,8 @@
    },
    {
     "name": "X",
-    "trials": null,
-    "sales": null
+    "trials": 0,
+    "sales": 0
    }
   ],
   "channel_note": null
@@ -2233,14 +2507,14 @@
  },
  "approvals": [
   [
-   "Weekly batch, Nov 22 to 28",
-   "Posts for 27 Nov went out (11 posts). The Buffer queue is empty again and nothing is scheduled for 28 Nov or later.",
-   "Needs your OK",
-   "warning"
+   "Daily posts, 30 Nov to 4 Dec",
+   "Posts went out every day 30 Nov to 3 Dec. At least 11 posts are scheduled in Buffer for today (4 Dec) from 09:00; the queue read was cut off, so more may be queued.",
+   "Running",
+   "success"
   ],
   [
    "Facebook page in Buffer",
-   "Buffer shows the Facebook page as connected again (28 Nov) and 3 Facebook posts went out on 27 Nov.",
+   "Connected. 4 Facebook posts went out on 3 Dec.",
    "Connected",
    "success"
   ],
@@ -2282,11 +2556,11 @@
   ]
  ],
  "next_moves": [
-  "Cyber Monday ends tonight, 30 Nov 23:59 London: keep the scratch-card links in the last posts of the day.",
-  "Instagram is not a connected channel in Buffer; connect it if you want Reels posted there.",
-  "Check why the tagged Black Friday links (utm_source 609, 610, 611) show no visits in Whop yet, so sales can be credited to a channel.",
-  "Review a card-update note for the failed $399.99 legacy renewal (27 Nov) and a trial-ending nudge for the trial that ends today 13:09 UTC.",
-  "Facebook delivers 0 to 4 impressions per post: test a shorter format or fewer posts there. Keep the 09:00 one-candle teaching question, it was the best slot on YouTube and TikTok on 29 Nov."
+  "Celebrate the 30 Nov conversion (MMM Pro $79.99 monthly): a short welcome note to that member needs your approval.",
+  "Review a card-update note for the failed $399.99 legacy renewal (27 Nov, card number incorrect); still open a week later.",
+  "Store visits ran 11 to 53 a day since 30 Nov and none of the 8 paid people came from a tagged link. Tagged code 612 brought 19 visitors and 610 brought 4: check where 612 is used.",
+  "Reach is flat: X 27 to 39 impressions, YouTube 4 views and Facebook 0 to 6 on 3 Dec. Test posts that open on one candle question with no sale copy, the pattern that did best on TikTok (87 and 76 views on 3 Dec).",
+  "Instagram is not a connected channel in Buffer; connect it if you want Reels posted there."
  ],
  "links": {
   "site": "https://www.maxmaserati.com",
@@ -2295,6 +2569,181 @@
  },
  "footer": "Education only. Not financial advice. Hypothetical results based on past data. Past results don't guarantee future results.",
  "daily_reports": [
+  {
+   "date": "2026-12-03",
+   "label": "Thu 3 Dec 2026 (London)",
+   "source": "Buffer metrics read 4 Dec ~07:30 London (X updated 03:06, Facebook 01:10, TikTok 01:19, YouTube Shorts public pages read 07:30; the 19:30 and 20:00 posts were only 5 to 7 hours old). 7-day average = per post, posts published 26 Nov to 2 Dec. Whop read 4 Dec.",
+   "verdict": "Below expectation: every channel under its 7-day average, no new trials or paid",
+   "tone": "warn",
+   "verdict_why": "11 posts went out (3 X, 4 Facebook, 2 YouTube, 2 TikTok). X got 27 to 39 impressions per post vs about 43 on average, YouTube 4 views per Short vs about 12, Facebook 0 to 6 impressions vs about 3 (in line apart from the 19:30 post at 0) and TikTok 87 and 76 views vs about 122. Store visits were 24 (52 on 2 Dec), with 0 new trials and 0 new paid members and no payments. Targets pace (the 1 to 30 Nov window has closed; actuals since 1 Nov): visits 975 vs 1,000+ target (on track), trials 10 vs 5 to 10 (on target), trial to paid 50.0% vs about 33% (ahead), new paying members 8 vs 2 to 3 (ahead), added recurring revenue +$133.72 vs +$160 to $240 (just under), Free Master Class sign-ups 0 vs 30 (behind).",
+   "channels": [
+    {
+     "name": "X",
+     "metric": "impressions",
+     "avg": {
+      "views": 42.8,
+      "likes": 0.1,
+      "comments": 0.0,
+      "clicks": 0.0
+     },
+     "avg_note": "7-day window 26 Nov to 2 Dec: 17 posts; median 43 impressions",
+     "posts": [
+      {
+       "title": "It took yesterday's high, then closed below yesterday's low",
+       "time": "13:31",
+       "views": 39,
+       "likes": 0,
+       "comments": 0,
+       "clicks": 0,
+       "url": "https://x.com/188479184/status/2128482242691281308"
+      },
+      {
+       "title": "Do opening gaps get touched again?",
+       "time": "16:45",
+       "views": 28,
+       "likes": 0,
+       "comments": 0,
+       "clicks": 0,
+       "url": "https://x.com/188479184/status/2128531075047551236"
+      },
+      {
+       "title": "News rule check: trade news days or sit out?",
+       "time": "19:31",
+       "views": 27,
+       "likes": 0,
+       "comments": 0,
+       "clicks": 0,
+       "url": "https://x.com/188479184/status/2128572836478398837"
+      }
+     ]
+    },
+    {
+     "name": "YouTube",
+     "metric": "views",
+     "avg": {
+      "views": 12.2,
+      "likes": 0.6,
+      "comments": 0.0,
+      "clicks": null
+     },
+     "avg_note": "7-day window 26 Nov to 2 Dec: 12 posts; median 10.0 views",
+     "posts": [
+      {
+       "title": "NQ breaks up more often than down. So why mid November?",
+       "time": "09:03",
+       "views": 4,
+       "likes": 0,
+       "comments": 0,
+       "clicks": null,
+       "url": "https://www.youtube.com/shorts/YteCtK1BGcE"
+      },
+      {
+       "title": "It took yesterday's high, then closed below yesterday's low",
+       "time": "13:31",
+       "views": 4,
+       "likes": 0,
+       "comments": 0,
+       "clicks": null,
+       "url": "https://www.youtube.com/shorts/VQ1tSsGUCiQ"
+      }
+     ]
+    },
+    {
+     "name": "Facebook",
+     "metric": "impressions",
+     "avg": {
+      "views": 3.2,
+      "likes": 0.1,
+      "comments": 0.0,
+      "clicks": 0.0
+     },
+     "avg_note": "7-day window 26 Nov to 2 Dec: 23 posts; median 2 impressions",
+     "posts": [
+      {
+       "title": "NQ breaks up more often than down. So why mid November?",
+       "time": "09:03",
+       "views": 6,
+       "likes": 0,
+       "comments": 0,
+       "clicks": 0,
+       "url": "https://www.facebook.com/reel/2677813462668469/"
+      },
+      {
+       "title": "Do opening gaps get touched again?",
+       "time": "16:45",
+       "views": 1,
+       "likes": 0,
+       "comments": 0,
+       "clicks": 0,
+       "url": "https://www.facebook.com/122230347332509369/posts/122234392940509369"
+      },
+      {
+       "title": "News rule check: trade news days or sit out?",
+       "time": "19:30",
+       "views": 0,
+       "likes": 0,
+       "comments": 0,
+       "clicks": 0,
+       "url": "https://www.facebook.com/122230347332509369/posts/122234404652509369"
+      },
+      {
+       "title": "It took yesterday's high, then closed below yesterday's low",
+       "time": "20:00",
+       "views": 2,
+       "likes": 0,
+       "comments": 0,
+       "clicks": 0,
+       "url": "https://www.facebook.com/reel/1208318334877098/"
+      }
+     ]
+    },
+    {
+     "name": "TikTok",
+     "metric": "views",
+     "avg": {
+      "views": 122.0,
+      "likes": 3.9,
+      "comments": 0.1,
+      "clicks": null
+     },
+     "avg_note": "7-day window 26 Nov to 2 Dec: 15 posts; median 128 views",
+     "posts": [
+      {
+       "title": "NQ breaks up more often than down. So why mid November?",
+       "time": "09:38",
+       "views": 87,
+       "likes": 6,
+       "comments": 0,
+       "clicks": null,
+       "url": "https://tiktok.com/@maxmaserati/video/7715000783045332230"
+      },
+      {
+       "title": "It took yesterday's high, then closed below yesterday's low",
+       "time": "13:33",
+       "views": 76,
+       "likes": 5,
+       "comments": 0,
+       "clicks": null,
+       "url": "https://tiktok.com/@maxmaserati/video/7715069939853298962"
+      }
+     ]
+    }
+   ],
+   "best": "Best: the 09:38 TikTok \"NQ breaks up more often than it breaks down\" with 87 views and 6 likes (the highest like count of the day). It opens with a question and a base-rate fact and has no sale line. The X post at 13:31 (39 impressions, the best X post of the day) was the same pattern: a one-candle question.",
+   "worst": "Worst: the 19:30 Facebook \"News rule check\" with 0 impressions, and both YouTube Shorts with 4 views each (vs about 12). The news-rule posts were a rule reminder with a poll rather than a candle to read, and they came out at the quietest slot. The Shorts may still be early: YouTube numbers are 18 to 22 hours old.",
+   "followers": "X followers 552 (+2 since 30 Nov, 550). YouTube subscribers 629 (no change since 30 Nov). No reading was stored for 1 to 3 Dec, so the change for 3 Dec alone is not known. Facebook and TikTok follower counts are not available through Buffer.",
+   "whop": "24 store visits on 3 Dec (975 since 1 Nov). 0 new trials and 0 new paid members; no payments on 2 or 3 Dec (last payment: a $25.00 MMM 1.0 renewal on 1 Dec 22:02 UTC). MRR is 2,145.51 (down 32.88 on 2 Dec, cause not checked). Failed payments: none new; the MMM 2.0 $399.99 renewal that failed on 27 Nov is still open and Whop lists 14 past-due memberships. No trial ends within 48 hours.",
+   "learned": [
+    "One-candle question posts with a base-rate fact keep out-reaching rule or poll posts on TikTok and X (87 and 39 on 3 Dec vs 0 to 27 for the news-rule posts).",
+    "Store visits are bursty (53 on 30 Nov, 52 on 2 Dec, 24 on 3 Dec) and none of the 8 paying people since 1 Nov came through a tagged link.",
+    "Facebook still returns 0 to 6 impressions per post, so its share of the daily effort returns very little."
+   ],
+   "suggestions": [
+    "Keep the 09:00 slot for a one-candle question with a base-rate fact on all channels; it was the best slot on TikTok again. Any change to scheduled posts needs your OK.",
+    "Send a short welcome note to the member who converted on 30 Nov and review a card-update note for the open $399.99 legacy renewal (both messages need your approval).",
+    "Check where tagged code 612 is used (19 visitors since 1 Nov) and put it on the best performing slot so a sale can be credited to a channel."
+   ]
+  },
   {
    "date": "2026-11-29",
    "label": "Sun 29 Nov 2026 (London)",
@@ -3022,100 +3471,6 @@
     "Reconnect the Facebook page in Buffer today; the 21 Nov 09:00 Facebook post will fail otherwise.",
     "Put a tagged link (utm_source=youtube, facebook or x) in every caption so the next visit spike and the next trial can be traced to a channel.",
     "Post a YouTube Short every day again (none went out on 20 Nov) and keep the chart-first question format for X, then check whether the 49-visit day repeats."
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "label": "Thu 19 Nov 2026 (London)",
-   "source": "Buffer read 20 Nov ~08:30 Amsterdam (X metrics last updated 19 Nov 18:03 UTC, YouTube 20 Nov 02:34 UTC). 7-day average = per post, posts published 12 to 18 Nov. Whop read 20 Nov ~08:30 Amsterdam.",
-   "verdict": "Below expectation",
-   "tone": "bad",
-   "verdict_why": "Three X posts and one YouTube Short went out on 19 Nov, none on Facebook (the Buffer Facebook channel is disconnected). The two later X posts were measured within minutes of posting, so only the 09:01 post has a real reading (24 impressions, 1 like, 1 comment). Whop had 7 visits, no trial, no sign-up and no payment collected, and the Pro 90-day first charge of $219.99 failed (card expired). Month to date (day 20 of 30): 494 Whop visits vs about 667 by today (74%, behind), 9 Pro trials vs about 3.3 (ahead), 1 new paid vs about 1.3 (slightly behind), Free Master Class sign-ups 0 vs 20 (behind), added monthly recurring revenue -$4.25 vs about +$107 (behind).",
-   "channels": [
-    {
-     "name": "X",
-     "metric": "impressions",
-     "avg": {
-      "views": 42.9,
-      "likes": 0.1,
-      "comments": 0.0,
-      "clicks": 0.0
-     },
-     "avg_note": "median 39.5 impressions per post, 12 posts published 12 to 18 Nov",
-     "posts": [
-      [
-       "09:01",
-       "Outside day, bottom-half close: does the next day take the low? (chart question)",
-       24,
-       1,
-       1,
-       0
-      ],
-      [
-       "18:04",
-       "Answer: 8 Sep took the low (65.6% stat)",
-       null,
-       null,
-       null,
-       null
-      ],
-      [
-       "21:30",
-       "363,348 combos, 1 passed (video)",
-       null,
-       null,
-       null,
-       null
-      ]
-     ]
-    },
-    {
-     "name": "YouTube",
-     "metric": "views",
-     "avg": {
-      "views": 17.0,
-      "likes": 1.2,
-      "comments": 0.0,
-      "clicks": null
-     },
-     "avg_note": "median 13 views per post, 12 posts published 12 to 18 Nov",
-     "posts": [
-      [
-       "21:30",
-       "We tested 363,348 combos. One passed.",
-       2,
-       1,
-       0,
-       null
-      ]
-     ]
-    },
-    {
-     "name": "Facebook",
-     "metric": "impressions",
-     "avg": {
-      "views": 4.6,
-      "likes": 0.2,
-      "comments": 0.0,
-      "clicks": 0.0
-     },
-     "avg_note": "median 5 impressions per post, 13 posts published 12 to 18 Nov",
-     "posts": []
-    }
-   ],
-   "best": "X chart question at 09:01 (24 impressions, 1 like, 1 comment): the only post that got a comment, which is the point of the question format. It is a small reach but the best real reading of the day; the 21:30 video on YouTube (2 views, 1 like) was measured about 5 hours after posting, so it is early.",
-   "worst": "No post can be called worst on real data: the X 18:04 and 21:30 posts show 0 impressions only because Buffer measured them 1 to 7 minutes after posting. The real miss is Facebook: nothing was posted all day because Buffer lost authorization for the Facebook page.",
-   "followers": "X followers 552 (552 on 18 Nov, no change). YouTube subscribers 625 (625 on 18 Nov, no change). No Facebook follower count available.",
-   "whop": "7 store visits on 19 Nov (11 on 18 Nov, 494 since 1 Nov; 1 so far on 20 Nov). 0 new trials, 0 free Mastery claims, 0 new paid, $0 collected. New failed payment: MMM Pro 90-day first charge $219.99 on 19 Nov 16:44 London, card expired, next attempt 21 Nov about 02:02. Earlier past-due first charges (Perfect Entry, Pro monthly x2, Pro yearly) were not collected on their retries. Whop MRR 2,223.28 on 19 Nov and 2,296.61 on 20 Nov (includes uncollected past-due charges).",
-   "learned": [
-    "Chart-first question posts on X (Yes or No, H or L) are the only format that drew a comment this week, even with tiny reach.",
-    "Reach per post is flat (X median about 40 impressions, YouTube about 15 views): the channel is not growing followers (X 552, YouTube 625, no change in 2 days).",
-    "Visits fell to 7 and 11 on 18 and 19 Nov with no tagged traffic; 244 of 251 visitors since 1 Nov are untagged."
-   ],
-   "suggestions": [
-    "Reconnect the Facebook page in Buffer today (Buffer, Channels, Facebook page, reconnect); until then the Facebook slots fail.",
-    "Add a tagged link (utm_source=youtube, facebook or x) to every caption so the next trial can be traced to a channel.",
-    "Send a card-update note to the five past-due first charges (needs Max's OK and a send path); the card-expired one has a retry on 21 Nov about 02:02."
    ]
   }
  ],
@@ -4752,6 +5107,22 @@
   {
    "date": "2026-11-29",
    "v": 12
+  },
+  {
+   "date": "2026-11-30",
+   "v": 53
+  },
+  {
+   "date": "2026-12-01",
+   "v": 18
+  },
+  {
+   "date": "2026-12-02",
+   "v": 52
+  },
+  {
+   "date": "2026-12-03",
+   "v": 24
   }
  ],
  "tradingview": {
@@ -5390,9 +5761,9 @@
    "launch_days": 25,
    "launch_days_up": 14,
    "launch_median_change_pct": 16,
-   "baseline_days": 115,
-   "baseline_median_change_pct": 3,
-   "baseline_share_up_pct": 51
+   "baseline_days": 119,
+   "baseline_median_change_pct": 0,
+   "baseline_share_up_pct": 50
   },
   "sources": [
    {
@@ -5406,6 +5777,14 @@
    {
     "name": "Code 201",
     "visits": null
+   },
+   {
+    "name": "Code 610",
+    "visits": 4
+   },
+   {
+    "name": "Code 612",
+    "visits": 19
    },
    {
     "name": "maxmaserati.com",
@@ -5436,47 +5815,63 @@
    {
     "key": "site",
     "label": "Site visitors (maxmaserati.com)",
-    "total": 328,
-    "range": "24 Oct to 28 Nov 2026",
+    "total": 433,
+    "range": "8 Sep to 4 Dec 2026 (pixel live since 31 Oct)",
     "countries": [
      {
       "name": "United States",
-      "people": 125
+      "people": 163
      },
      {
       "name": "Haiti",
-      "people": 57
+      "people": 64
      },
      {
       "name": "Brazil",
-      "people": 15
+      "people": 20
      },
      {
       "name": "Dominican Republic",
-      "people": 13
+      "people": 15
      },
      {
       "name": "India",
-      "people": 11
-     },
-     {
-      "name": "France",
-      "people": 10
-     },
-     {
-      "name": "United Kingdom",
-      "people": 9
-     },
-     {
-      "name": "Canada",
-      "people": 8
+      "people": 15
      },
      {
       "name": "China",
-      "people": 6
+      "people": 12
+     },
+     {
+      "name": "France",
+      "people": 11
+     },
+     {
+      "name": "United Kingdom",
+      "people": 10
+     },
+     {
+      "name": "Canada",
+      "people": 9
+     },
+     {
+      "name": "Sweden",
+      "people": 7
      },
      {
       "name": "Ireland",
+      "people": 6
+     },
+     {
+      "name": "Germany",
+      "people": 4
+     },
+     {
+      "name": "Spain",
+      "people": 4
+     },
+     {
+      "name": "Netherlands",
       "people": 4
      },
      {
@@ -5484,11 +5879,11 @@
       "people": 4
      },
      {
-      "name": "Germany",
+      "name": "BY",
       "people": 3
      },
      {
-      "name": "Spain",
+      "name": "Cambodia",
       "people": 3
      },
      {
@@ -5496,7 +5891,7 @@
       "people": 3
      },
      {
-      "name": "Sweden",
+      "name": "Turkey",
       "people": 3
      },
      {
@@ -5504,7 +5899,23 @@
       "people": 2
      },
      {
+      "name": "Bangladesh",
+      "people": 2
+     },
+     {
       "name": "Bulgaria",
+      "people": 2
+     },
+     {
+      "name": "Bolivia",
+      "people": 2
+     },
+     {
+      "name": "BS",
+      "people": 2
+     },
+     {
+      "name": "Chile",
       "people": 2
      },
      {
@@ -5516,11 +5927,15 @@
       "people": 2
      },
      {
-      "name": "Cambodia",
+      "name": "Latvia",
       "people": 2
      },
      {
-      "name": "Netherlands",
+      "name": "Malaysia",
+      "people": 2
+     },
+     {
+      "name": "NO",
       "people": 2
      },
      {
@@ -5528,7 +5943,23 @@
       "people": 2
      },
      {
+      "name": "SA",
+      "people": 2
+     },
+     {
+      "name": "SG",
+      "people": 2
+     },
+     {
+      "name": "Thailand",
+      "people": 2
+     },
+     {
       "name": "Taiwan",
+      "people": 2
+     },
+     {
+      "name": "VN",
       "people": 2
      },
      {
@@ -5552,18 +5983,6 @@
       "people": 1
      },
      {
-      "name": "Bolivia",
-      "people": 1
-     },
-     {
-      "name": "BS",
-      "people": 1
-     },
-     {
-      "name": "Chile",
-      "people": 1
-     },
-     {
       "name": "Colombia",
       "people": 1
      },
@@ -5572,7 +5991,19 @@
       "people": 1
      },
      {
+      "name": "GR",
+      "people": 1
+     },
+     {
+      "name": "GY",
+      "people": 1
+     },
+     {
       "name": "Indonesia",
+      "people": 1
+     },
+     {
+      "name": "Italy",
       "people": 1
      },
      {
@@ -5592,6 +6023,10 @@
       "people": 1
      },
      {
+      "name": "KN",
+      "people": 1
+     },
+     {
       "name": "South Korea",
       "people": 1
      },
@@ -5600,19 +6035,15 @@
       "people": 1
      },
      {
-      "name": "Latvia",
-      "people": 1
-     },
-     {
       "name": "Madagascar",
       "people": 1
      },
      {
-      "name": "Malaysia",
+      "name": "Nigeria",
       "people": 1
      },
      {
-      "name": "Nigeria",
+      "name": "NP",
       "people": 1
      },
      {
@@ -5624,6 +6055,10 @@
       "people": 1
      },
      {
+      "name": "PL",
+      "people": 1
+     },
+     {
       "name": "PR",
       "people": 1
      },
@@ -5632,65 +6067,53 @@
       "people": 1
      },
      {
-      "name": "SA",
-      "people": 1
-     },
-     {
-      "name": "SG",
-      "people": 1
-     },
-     {
-      "name": "TC",
-      "people": 1
-     },
-     {
-      "name": "Thailand",
-      "people": 1
-     },
-     {
-      "name": "Turkey",
-      "people": 1
-     },
-     {
       "name": "Ukraine",
       "people": 1
      },
      {
-      "name": "US Virgin Islands",
+      "name": "UY",
       "people": 1
      },
      {
-      "name": "VN",
+      "name": "US Virgin Islands",
       "people": 1
      }
     ],
     "cities": [
      {
       "name": "Port-au-Prince",
-      "people": 28
+      "people": 33
      },
      {
       "name": "Delmas",
-      "people": 15
+      "people": 18
      },
      {
       "name": "Council Bluffs",
       "people": 14
      },
      {
+      "name": "Ashburn",
+      "people": 10
+     },
+     {
+      "name": "Boardman",
+      "people": 10
+     },
+     {
       "name": "Pétionville",
       "people": 10
      },
      {
-      "name": "Ashburn",
-      "people": 8
-     },
-     {
-      "name": "Boardman",
-      "people": 8
-     },
-     {
       "name": "Dallas",
+      "people": 8
+     },
+     {
+      "name": "London",
+      "people": 7
+     },
+     {
+      "name": "Luleå",
       "people": 7
      },
      {
@@ -5698,19 +6121,27 @@
       "people": 7
      },
      {
-      "name": "London",
-      "people": 6
+      "name": "Atlanta",
+      "people": 5
+     },
+     {
+      "name": "Clonee",
+      "people": 5
+     },
+     {
+      "name": "Miami",
+      "people": 5
      },
      {
       "name": "Prineville",
       "people": 5
      },
      {
-      "name": "Clonee",
-      "people": 4
+      "name": "The Dalles",
+      "people": 5
      },
      {
-      "name": "Miami",
+      "name": "New York City",
       "people": 4
      },
      {
@@ -5718,7 +6149,11 @@
       "people": 4
      },
      {
-      "name": "Atlanta",
+      "name": "São Paulo",
+      "people": 4
+     },
+     {
+      "name": "Altoona",
       "people": 3
      },
      {
@@ -5730,11 +6165,11 @@
       "people": 3
      },
      {
-      "name": "Luleå",
+      "name": "Minsk",
       "people": 3
      },
      {
-      "name": "New York City",
+      "name": "Morganton",
       "people": 3
      },
      {
@@ -5746,15 +6181,31 @@
       "people": 3
      },
      {
+      "name": "Phnom Penh",
+      "people": 3
+     },
+     {
+      "name": "Randolph",
+      "people": 3
+     },
+     {
       "name": "Saint-Marc",
+      "people": 3
+     },
+     {
+      "name": "Santiago de los Caballeros",
       "people": 3
      },
      {
       "name": "Toronto",
       "people": 3
+     },
+     {
+      "name": "Zhengzhou",
+      "people": 3
      }
     ],
-    "note": "People with a Whop pixel page view, IP location, re-run 28 Nov (Whop funnel, read in 5-day windows). The city lists were cut off by the connector in most windows, so counts are the largest seen per window or earlier run (a minimum, not exact)."
+    "note": "Whop pixel page views on maxmaserati.com, IP location, last 90 days, re-run 4 Dec. 433 people in total (10 with no country). Cities from country-group queries. Some city traffic (Ashburn, Council Bluffs, Boardman, The Dalles, Prineville) looks like data-center traffic."
    },
    {
     "key": "store",
@@ -5777,8 +6228,8 @@
    {
     "key": "buyers",
     "label": "Buyers (completed payment)",
-    "total": 63,
-    "range": "30 Aug to 27 Nov 2026",
+    "total": 62,
+    "range": "8 Sep to 4 Dec 2026",
     "countries": [
      {
       "name": "United States",
@@ -5801,10 +6252,6 @@
       "people": 3
      },
      {
-      "name": "United Arab Emirates",
-      "people": 2
-     },
-     {
       "name": "Germany",
       "people": 2
      },
@@ -5815,6 +6262,10 @@
      {
       "name": "Taiwan",
       "people": 2
+     },
+     {
+      "name": "United Arab Emirates",
+      "people": 1
      },
      {
       "name": "Bangladesh",
@@ -5851,26 +6302,22 @@
      {
       "name": "Turkey",
       "people": 1
-     },
-     {
-      "name": "South Africa",
-      "people": 1
      }
     ],
     "cities": [
      {
       "name": "Port-au-Prince",
-      "people": 4
+      "people": 5
      },
      {
       "name": "Santo Domingo",
       "people": 3
      }
     ],
-    "note": "People with at least one completed Whop payment (payment.completed, includes $0 trial and free sign-ups), IP location, last 90 days, re-run 27 Nov: 63 people (4 with no country). City list complete (the city counts add up to the total). Not re-run on 28 Nov (the buyer breakdown could not be re-queried in the same form): figures are from 27 Nov. Not re-run on 28 Nov (the buyer breakdown could not be re-queried in the same form): figures are from 27 Nov."
+    "note": "People with a completed payment event (includes $0 free claims and renewals), IP location, re-run 4 Dec."
    }
   ],
-  "as_of": "28 Nov 2026 (site, carried; 34 more store visits since); 27 Nov 2026 (buyers, store, trials). Not re-queried 30 Nov: no new payments since 28 Nov.",
+  "as_of": "4 Dec 2026 (site and buyers re-queried; Whop store and trials groups are not available through the connector)",
   "note": "People counted once per range. Cities with fewer than 3 people are hidden."
  }
 }
